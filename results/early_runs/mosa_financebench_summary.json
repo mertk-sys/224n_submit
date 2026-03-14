@@ -1,0 +1,15 @@
+{
+  "model": "meta-llama/Llama-3.2-3B-Instruct",
+  "system": "mosa",
+  "benchmark": "financebench",
+  "num_examples": 5,
+  "metric_name": "Accuracy",
+  "metric_value": 0.4,
+  "metric_value_percent": 40.0,
+  "avg_time_seconds": 50.51,
+  "total_time_seconds": 252.55,
+  "avg_input_tokens": 6781,
+  "avg_output_tokens": 498,
+  "total_cost_usd": 0.0414,
+  "cost_per_query_usd": 0.00828
+}

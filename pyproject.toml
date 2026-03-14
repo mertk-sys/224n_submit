@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mosa"
+version = "0.1.0"
+description = "Mixture-of-Specialized-Agents for CS224N"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Haseeb Ismail", email = "haseeb.ismail@stanford.edu"}
+]
+
+dependencies = [
+    "transformers>=4.44.0",
+    "accelerate>=0.34.0",
+    "peft>=0.13.0",
+    "trl>=0.11.0",
+    "bitsandbytes>=0.43.0",
+    "vllm>=0.6.0",
+    "openai>=1.40.0",
+    "langgraph>=0.2.0",
+    "langchain-core>=0.3.0",
+    "datasets>=2.20.0",
+    "pydantic>=2.8.0",
+    "pandas>=2.2.0",
+    "scipy>=1.11.0",
+    "rouge-score>=0.1.2",
+    "tiktoken>=0.5.0",
+    "PyPDF2>=3.0.0",
+    "beautifulsoup4>=4.12.0",
+    "tqdm>=4.65.0",
+    "google-genai>=0.3.0",
+    "python-dotenv>=1.0.0",
+    "requests>=2.31.0",
+    "matplotlib>=3.7.0",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "black>=23.0",
+    "ruff>=0.0.200",
+    "mypy>=1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mosa*"]
+
+[tool.setuptools.package-data]
+mosa = ["py.typed"]
+
+[tool.black]
+line-length = 100
+target-version = ['py310']
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

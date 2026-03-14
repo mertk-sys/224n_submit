@@ -1,0 +1,20 @@
+{
+  "model": "meta-llama/Llama-3.2-3B-Instruct",
+  "system": "mosa",
+  "benchmark": "longhealth",
+  "num_examples": 100,
+  "metric_name": "Accuracy",
+  "metric_value": 0.61,
+  "metric_value_percent": 61.0,
+  "avg_time_seconds": 102.3,
+  "total_time_seconds": 10230.11,
+  "avg_input_tokens": 108427,
+  "avg_output_tokens": 2888,
+  "total_cost_usd": 8.6672,
+  "cost_per_query_usd": 0.086672,
+  "n_samples": 3,
+  "total_samples_generated": 270,
+  "total_samples_abstained": 7,
+  "avg_samples_used_per_query": 2.63,
+  "avg_abstention_rate": 0.0183
+}

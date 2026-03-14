@@ -1,0 +1,34 @@
+[
+  {
+    "id": "patient_01_q0",
+    "question": "Which of the following is NOT part of the current treatment regimen for Mrs. Sample's DLBCL?",
+    "predicted": "Multiple Sclerosis",
+    "gold": "Vincristine",
+    "score": 0,
+    "confidence": 0.9,
+    "rounds": 1,
+    "input_tokens": 4580,
+    "output_tokens": 139,
+    "time_seconds": 20.57,
+    "history": [
+      "Round 1: Orchestrator created 1 sub-question(s)",
+      "Round 1: Synthesizer \u2014 single-agent pass-through, confidence=0.90"
+    ]
+  },
+  {
+    "id": "patient_01_q1",
+    "question": "In the context of Mrs. Sample's other diagnoses, which of the following is NOT accurate based on the provided information?",
+    "predicted": "1",
+    "gold": "She has 3-vessel CHD.",
+    "score": 0,
+    "confidence": 0.9,
+    "rounds": 1,
+    "input_tokens": 4583,
+    "output_tokens": 154,
+    "time_seconds": 19.77,
+    "history": [
+      "Round 1: Orchestrator created 1 sub-question(s)",
+      "Round 1: Synthesizer \u2014 single-agent pass-through, confidence=0.90"
+    ]
+  }
+]

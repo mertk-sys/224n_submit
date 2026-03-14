@@ -1,0 +1,20 @@
+{
+  "model": "meta-llama/Llama-3.2-3B-Instruct",
+  "system": "mosa",
+  "benchmark": "qasper",
+  "num_examples": 520,
+  "metric_name": "Answer F1",
+  "metric_value": 0.2415,
+  "metric_value_percent": 24.15,
+  "avg_time_seconds": 54.32,
+  "total_time_seconds": 28246.94,
+  "avg_input_tokens": 23983,
+  "avg_output_tokens": 1153,
+  "total_cost_usd": 23.9314,
+  "cost_per_query_usd": 0.046022,
+  "n_samples": 3,
+  "total_samples_generated": 595,
+  "total_samples_abstained": 20,
+  "avg_samples_used_per_query": 1.11,
+  "avg_abstention_rate": 0.0288
+}

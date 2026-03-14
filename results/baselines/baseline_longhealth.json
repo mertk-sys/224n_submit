@@ -1,0 +1,802 @@
+[
+  {
+    "id": "patient_16_q0",
+    "question": "What was the cause of Mr. John Chapman's admission to the clinic on 04/03/2017?",
+    "predicted": "C",
+    "gold": "Motocross accident",
+    "score": 1,
+    "time_seconds": 6.68
+  },
+  {
+    "id": "patient_16_q1",
+    "question": "What condition did Mr. Chapman NOT have a history of prior to his admission on 04/03/2017?",
+    "predicted": "A",
+    "gold": "Diabetes Mellitus",
+    "score": 1,
+    "time_seconds": 5.91
+  },
+  {
+    "id": "patient_16_q2",
+    "question": "What was the initial RASS score for Mr. Chapman upon admission on 04/03/2017?",
+    "predicted": "B",
+    "gold": "-4",
+    "score": 1,
+    "time_seconds": 5.94
+  },
+  {
+    "id": "patient_16_q3",
+    "question": "What was identified in Mr. Chapman's blood cultures during his stay from 04/03/2017 to 05/01/2017?",
+    "predicted": "B",
+    "gold": "Staphylococcus capitis",
+    "score": 0,
+    "time_seconds": 5.97
+  },
+  {
+    "id": "patient_16_q4",
+    "question": "On which date was Mr. Chapman's ventriculoperitoneal shunt placed?",
+    "predicted": "D",
+    "gold": "05/01/2017",
+    "score": 1,
+    "time_seconds": 5.99
+  },
+  {
+    "id": "patient_16_q5",
+    "question": "What was the main complication identified in Mr. Chapman's chest X-ray on 04/24/2017?",
+    "predicted": "C",
+    "gold": "infiltrates",
+    "score": 1,
+    "time_seconds": 5.94
+  },
+  {
+    "id": "patient_16_q6",
+    "question": "Which antibiotic was Mr. Chapman NOT prescribed during his ICU stay?",
+    "predicted": "A",
+    "gold": "Vancomycin",
+    "score": 1,
+    "time_seconds": 5.97
+  },
+  {
+    "id": "patient_16_q7",
+    "question": "What was the pressure setting of the right VP shunt implanted in Mr. Chapman?",
+    "predicted": "C",
+    "gold": "3 cm H2O",
+    "score": 1,
+    "time_seconds": 6.0
+  },
+  {
+    "id": "patient_16_q8",
+    "question": "On which date was a Doppler ultrasound performed in Mr. Chapman to check the groin puncture site after angiography?",
+    "predicted": "B",
+    "gold": "05/26/2019",
+    "score": 1,
+    "time_seconds": 6.01
+  },
+  {
+    "id": "patient_16_q9",
+    "question": "During Mr. Chapman's stay from 05/25/2019 to 05/26/2019, what was the indication for angiography?",
+    "predicted": "A",
+    "gold": "Pseudoaneurysm of the left ICA",
+    "score": 1,
+    "time_seconds": 6.04
+  },
+  {
+    "id": "patient_16_q10",
+    "question": "On what date was Mr. Chapman's cerebral digital subtraction angiography performed?",
+    "predicted": "E",
+    "gold": "05/25/2019",
+    "score": 1,
+    "time_seconds": 6.05
+  },
+  {
+    "id": "patient_16_q11",
+    "question": "What was Mr. Chapman's hemoglobin level upon last discharge from inpatient care?",
+    "predicted": "D",
+    "gold": "14.3 g/dL",
+    "score": 1,
+    "time_seconds": 6.07
+  },
+  {
+    "id": "patient_16_q12",
+    "question": "Which medication was NOT part of Mr. Chapman's regimen post-transfer?",
+    "predicted": "C",
+    "gold": "Diazepam",
+    "score": 0,
+    "time_seconds": 6.07
+  },
+  {
+    "id": "patient_16_q13",
+    "question": "Regarding Mr. Chapman, what was the finding in the CT Head on 04/21/2017?",
+    "predicted": "C",
+    "gold": "Malresorptive hydrocephalus",
+    "score": 1,
+    "time_seconds": 6.03
+  },
+  {
+    "id": "patient_16_q14",
+    "question": "Which antibiotic therapy was initiated in Mr. Chapman for suspected ventriculitis?",
+    "predicted": "D",
+    "gold": "Ciprofloxacin",
+    "score": 1,
+    "time_seconds": 6.04
+  },
+  {
+    "id": "patient_16_q15",
+    "question": "What was the creatinine level upon Mr. Chapman's discharge from the outpatient clinic in 2018?",
+    "predicted": "D",
+    "gold": "0.44 mg/dL",
+    "score": 1,
+    "time_seconds": 6.08
+  },
+  {
+    "id": "patient_16_q16",
+    "question": "Which sedative was Mr. Chapman on during the weaning process?",
+    "predicted": "C",
+    "gold": "Clonidine",
+    "score": 1,
+    "time_seconds": 6.08
+  },
+  {
+    "id": "patient_16_q17",
+    "question": "Which complication did Mr. Chapman NOT experience during his ICU stay?",
+    "predicted": "A",
+    "gold": "Diabetes insipidus",
+    "score": 1,
+    "time_seconds": 6.1
+  },
+  {
+    "id": "patient_16_q18",
+    "question": "Comparing the laboratory results of Mr. John Chapman between 2018 and 2019, which of the following statements is correct?\n",
+    "predicted": "A",
+    "gold": "The creatinine level normalized from a previously low value to within the reference range.",
+    "score": 1,
+    "time_seconds": 6.11
+  },
+  {
+    "id": "patient_16_q19",
+    "question": "Please select the correct chronological order of the radiological imaging studies Mr. Chapman received:",
+    "predicted": "A",
+    "gold": "Full-Body CT < CT Head < Chest X-ray < CT Head < Bedside Chest X-ray < Brain MRI < Bedside Chest X-ray < CT Head < CT Head Angiography with Perfusion < CT Head < CT Head < Supra-aortic Angiography < Doppler ultrasound of the right groin",
+    "score": 1,
+    "time_seconds": 6.27
+  },
+  {
+    "id": "patient_17_q0",
+    "question": "On which date did Mr. Brian Carter initially present to the facility with symptoms?",
+    "predicted": "A",
+    "gold": "09/28/2021",
+    "score": 0,
+    "time_seconds": 6.32
+  },
+  {
+    "id": "patient_17_q1",
+    "question": "Which medication was Mr. Carter taking upon admission for bronchial asthma?",
+    "predicted": "C",
+    "gold": "Montelukast",
+    "score": 1,
+    "time_seconds": 6.3
+  },
+  {
+    "id": "patient_17_q2",
+    "question": "After the detection of Aspergillus, for how long was Mr. Carter recommended to continue antifungal therapy?",
+    "predicted": "B",
+    "gold": "4-6 weeks",
+    "score": 1,
+    "time_seconds": 6.3
+  },
+  {
+    "id": "patient_17_q3",
+    "question": "What therapy was initiated in Mr. Carter on 09/30/2021 due to radiological suspicion of atypical pneumonia?",
+    "predicted": "C",
+    "gold": "Piperacillin/Tazobactam, Clarithromycin, and Cotrimoxazole",
+    "score": 1,
+    "time_seconds": 6.31
+  },
+  {
+    "id": "patient_17_q4",
+    "question": "What was Mr. Carter's hemoglobin level at his last discharge?",
+    "predicted": "C",
+    "gold": "15.8 g/dL",
+    "score": 0,
+    "time_seconds": 6.32
+  },
+  {
+    "id": "patient_17_q5",
+    "question": "Which antibiotic therapy was Mr. Carter on that was escalated to Meropenem on 10/05/2021?",
+    "predicted": "A",
+    "gold": "Piperacillin/Tazobactam",
+    "score": 1,
+    "time_seconds": 6.33
+  },
+  {
+    "id": "patient_17_q6",
+    "question": "How was Mr. Carter's thyroid-stimulating hormone (TSH) level characterized?",
+    "predicted": "D",
+    "gold": "Within normal range",
+    "score": 1,
+    "time_seconds": 6.33
+  },
+  {
+    "id": "patient_17_q7",
+    "question": "Which parameter in Mr. Carter's lab results indicated a normalization trend from November 2021 to February 2022 but still remained below the reference range?",
+    "predicted": "C",
+    "gold": "Hemoglobin levels",
+    "score": 1,
+    "time_seconds": 6.34
+  },
+  {
+    "id": "patient_17_q8",
+    "question": "Which therapy was discontinued and replaced with Dexamethasone 10 mg upon the deterioration of Mr. Carter's oxygenation on 09/30/2021?",
+    "predicted": "B",
+    "gold": "Prednisolone",
+    "score": 1,
+    "time_seconds": 6.35
+  },
+  {
+    "id": "patient_17_q9",
+    "question": "How long was Mr. Carter's prone positioning therapy, which was included in the conservative ARDS therapy?",
+    "predicted": "B",
+    "gold": "A total of 9 prone positions, 16 hours each",
+    "score": 1,
+    "time_seconds": 6.35
+  },
+  {
+    "id": "patient_17_q10",
+    "question": "Mr. Carter's arterial blood gas analysis revealed an oxygenation disorder with a paO2 of how many mmHg?",
+    "predicted": "A",
+    "gold": "50 mmHg",
+    "score": 1,
+    "time_seconds": 6.36
+  },
+  {
+    "id": "patient_17_q11",
+    "question": "Regarding Mr. Carter, what was the primary reason for initiating therapy with Methotrexate (Trexall) 25 mg upon admission?",
+    "predicted": "D",
+    "gold": "Rheumatoid arthritis",
+    "score": 1,
+    "time_seconds": 6.36
+  },
+  {
+    "id": "patient_17_q12",
+    "question": "Which of the following was NOT listed under Mr. Carter's \"Other Diagnoses\"?",
+    "predicted": "D",
+    "gold": "Pulmonary embolism",
+    "score": 1,
+    "time_seconds": 6.37
+  },
+  {
+    "id": "patient_17_q13",
+    "question": "Regarding Mr. Carter, what condition was indicated by the echo-free cystic structure identified in the right lower lobe on the ultrasound abdomen performed on 11/01/2021?",
+    "predicted": "C",
+    "gold": "Congenital cyst",
+    "score": 1,
+    "time_seconds": 6.37
+  },
+  {
+    "id": "patient_17_q14",
+    "question": "Which medication was Mr. Carter prescribed upon his last recorded discharge that was not part of his initial medication upon admission?",
+    "predicted": "B",
+    "gold": "Toprol XL",
+    "score": 1,
+    "time_seconds": 6.39
+  },
+  {
+    "id": "patient_17_q15",
+    "question": "Mr. Carter's transesophageal echocardiogram on 11/26/2020 revealed hypokinesia of which cardiac region?",
+    "predicted": "D",
+    "gold": "RIVA area",
+    "score": 1,
+    "time_seconds": 6.38
+  },
+  {
+    "id": "patient_17_q16",
+    "question": "What significant change was observed in Mr. Carter's thorax imaging on 10/16/2021 compared to the previous examinations?",
+    "predicted": "C",
+    "gold": "Heart borderline enlarged",
+    "score": 0,
+    "time_seconds": 6.38
+  },
+  {
+    "id": "patient_17_q17",
+    "question": "According to the reports, how long was Mr. Carter's initial intubation period?",
+    "predicted": "B",
+    "gold": "From 09/30 to 10/13",
+    "score": 0,
+    "time_seconds": 6.52
+  },
+  {
+    "id": "patient_17_q18",
+    "question": "What change in Mr. Carter's blood profile from November 2021 to February 2022 might suggest an improvement in his hepatic function?",
+    "predicted": "B",
+    "gold": "Decrease in Gamma-GT from 200 U/L to 38 U/L",
+    "score": 1,
+    "time_seconds": 6.54
+  },
+  {
+    "id": "patient_17_q19",
+    "question": "Please select the correct chronological order of the radiological imaging studies Mr. Carter received:",
+    "predicted": "E",
+    "gold": "CT chest < Chest X-ray bedside < Chest X-ray bedside < Chest X-ray bedside < Chest X-ray bedside < Chest X-ray bedside < Chest X-ray bedside < Abdominal ultrasound < Chest X-ray",
+    "score": 1,
+    "time_seconds": 6.54
+  },
+  {
+    "id": "patient_18_q0",
+    "question": "What was Mr. David Romero's left ventricular ejection fraction (LVEF) measured in myocardial perfusion scintigraphy in September 2022?",
+    "predicted": "C",
+    "gold": "53%",
+    "score": 0,
+    "time_seconds": 6.95
+  },
+  {
+    "id": "patient_18_q1",
+    "question": "On which date was Mr. Romero's myocardial biopsy performed that revealed a positive detection of HCV-specific RNA?",
+    "predicted": "A",
+    "gold": "01/27/2014",
+    "score": 1,
+    "time_seconds": 6.94
+  },
+  {
+    "id": "patient_18_q2",
+    "question": "What is the correct dosage of Ramipril (Altace) prescribed upon Mr. Romero's discharge in May 2023?",
+    "predicted": "B",
+    "gold": "2.5 mg once daily",
+    "score": 0,
+    "time_seconds": 6.96
+  },
+  {
+    "id": "patient_18_q3",
+    "question": "According to the text, which heart valve showed mild insufficiency graded 1 on a 3-grade scale in Mr. Romero?",
+    "predicted": "D",
+    "gold": "Mitral valve",
+    "score": 1,
+    "time_seconds": 6.95
+  },
+  {
+    "id": "patient_18_q4",
+    "question": "Considering the lab results upon discharge in March 2016 and June 2016 in Mr. Romero, which of the following renal function markers showed a consistent formal increase above the normal range?",
+    "predicted": "B",
+    "gold": "Both B) Urea and C) Creatinine",
+    "score": 1,
+    "time_seconds": 6.96
+  },
+  {
+    "id": "patient_18_q5",
+    "question": "On which date was a CRT-ICD system successfully implanted in Mr. Romero?",
+    "predicted": "E",
+    "gold": "2016-05-07 00:00:00",
+    "score": 0,
+    "time_seconds": 6.96
+  },
+  {
+    "id": "patient_18_q6",
+    "question": "What was the diagnosis related to the myocardial biopsy findings on 01/27/2014 in Mr. Romero?",
+    "predicted": "A",
+    "gold": "No significant myocardial damage",
+    "score": 1,
+    "time_seconds": 6.97
+  },
+  {
+    "id": "patient_18_q7",
+    "question": "What was Mr. Romero's blood pressure response during the stress echocardiography test?",
+    "predicted": "E",
+    "gold": "Increased from 112/80 mmHg to 175/90 mmHg",
+    "score": 1,
+    "time_seconds": 6.96
+  },
+  {
+    "id": "patient_18_q8",
+    "question": "What medication was added to Mr. Romero's regimen after the angiography revealed diffuse coronary atherosclerosis?",
+    "predicted": "C",
+    "gold": "Ranolazine",
+    "score": 1,
+    "time_seconds": 6.95
+  },
+  {
+    "id": "patient_18_q9",
+    "question": "What was the new diagnosis added to Mr. Romero's medical history as of 05/04/2016?",
+    "predicted": "B",
+    "gold": "Type 2 diabetes mellitus",
+    "score": 1,
+    "time_seconds": 6.97
+  },
+  {
+    "id": "patient_18_q10",
+    "question": "Which of the following was NOT a finding in Mr. Romero's myocardial biopsy on 01/27/2014?",
+    "predicted": "D",
+    "gold": "Evidence of acute inflammation-associated myocardial cell necrosis",
+    "score": 1,
+    "time_seconds": 6.97
+  },
+  {
+    "id": "patient_18_q11",
+    "question": "What was the heart rate reported in Mr. Romero's ECG from 06/30/2016?",
+    "predicted": "B",
+    "gold": "69 bpm",
+    "score": 1,
+    "time_seconds": 7.03
+  },
+  {
+    "id": "patient_18_q12",
+    "question": "What was the maximum workload Mr. Romero achieved during the stress echocardiography?",
+    "predicted": "B",
+    "gold": "150 watts",
+    "score": 0,
+    "time_seconds": 7.03
+  },
+  {
+    "id": "patient_18_q13",
+    "question": "On Mr. Romero's ECG at discharge on 05/21/2023, what was the QRS duration?",
+    "predicted": "B",
+    "gold": "122 ms",
+    "score": 1,
+    "time_seconds": 6.97
+  },
+  {
+    "id": "patient_18_q14",
+    "question": "What was Mr. Romero's reported blood pressure on 09/29/2023?",
+    "predicted": "B",
+    "gold": "Not specified",
+    "score": 0,
+    "time_seconds": 6.96
+  },
+  {
+    "id": "patient_18_q15",
+    "question": "What change in Mr. Romero's left ventricular ejection fraction was observed between the echocardiography reports dated 06/15/2016 and 06/30/2016?",
+    "predicted": "C",
+    "gold": "Increased from 28% to 29%",
+    "score": 1,
+    "time_seconds": 6.96
+  },
+  {
+    "id": "patient_18_q16",
+    "question": "Which lab parameter showed an abnormal value in Mr. Romero's results dated 09/29/2023?",
+    "predicted": "A",
+    "gold": "C-reactive Protein",
+    "score": 1,
+    "time_seconds": 7.03
+  },
+  {
+    "id": "patient_18_q17",
+    "question": "What can be inferred about the thyroid function from Mr. Romero's lab results of March 2016 and June 2016?",
+    "predicted": "C",
+    "gold": "Normal thyroid function, as indicated by T3 and T4 within reference range",
+    "score": 1,
+    "time_seconds": 6.97
+  },
+  {
+    "id": "patient_18_q18",
+    "question": "Which of Mr. Romero's medications, present in both March 2016 and May 2023, had a change in its dosing frequency?",
+    "predicted": "D",
+    "gold": "Torasemide (Torem)",
+    "score": 1,
+    "time_seconds": 6.96
+  },
+  {
+    "id": "patient_18_q19",
+    "question": "Please select the correct chronological order of the radiology/nuclear medicine imaging studies Mr. Romero received:",
+    "predicted": "E",
+    "gold": "Chest X-ray < Carotid Doppler Ultrasound < Myocardial Perfuson Scintigraphy < Chest X-ray in two planes",
+    "score": 1,
+    "time_seconds": 7.14
+  },
+  {
+    "id": "patient_19_q0",
+    "question": "What congenital heart condition was Mr. Nilsson diagnosed with?",
+    "predicted": "C",
+    "gold": "Hypoplastic Left Heart Syndrome",
+    "score": 1,
+    "time_seconds": 7.33
+  },
+  {
+    "id": "patient_19_q1",
+    "question": "Which surgical procedure did Mr. Nilsson undergo for his heart condition?",
+    "predicted": "D",
+    "gold": "Damus-Kaye-Stansel Procedure",
+    "score": 1,
+    "time_seconds": 7.33
+  },
+  {
+    "id": "patient_19_q2",
+    "question": "What was Mr. Nilsson's body weight at discharge in 02/02/05?",
+    "predicted": "B",
+    "gold": "5060 g",
+    "score": 0,
+    "time_seconds": 7.31
+  },
+  {
+    "id": "patient_19_q3",
+    "question": "What was a finding in Mr. Nilsson's echocardiography in January 2006?",
+    "predicted": "B",
+    "gold": "Tricuspid valve insufficiency",
+    "score": 1,
+    "time_seconds": 7.31
+  },
+  {
+    "id": "patient_19_q4",
+    "question": "What condition was observed in Mr. Nilsson's liver during sonography?",
+    "predicted": "C",
+    "gold": "Chronic liver congestion",
+    "score": 1,
+    "time_seconds": 7.34
+  },
+  {
+    "id": "patient_19_q5",
+    "question": "What type of heart murmur was noted in Mr. Nilsson's physical examination in January 2005?",
+    "predicted": "A",
+    "gold": "3/6 systolic murmur auscultated on the left parasternal side",
+    "score": 1,
+    "time_seconds": 7.32
+  },
+  {
+    "id": "patient_19_q6",
+    "question": "What abnormality was observed in Mr. Nilsson's ECG on July 2nd 2008?",
+    "predicted": "B",
+    "gold": "ST depression and T-wave positivity",
+    "score": 1,
+    "time_seconds": 7.33
+  },
+  {
+    "id": "patient_19_q7",
+    "question": "What was Mr. Nilsson's weight and height in December 2021?",
+    "predicted": "C",
+    "gold": "47 kg and 169 cm",
+    "score": 1,
+    "time_seconds": 7.33
+  },
+  {
+    "id": "patient_19_q8",
+    "question": "What was Mr. Nilsson's oxygen saturation level in January 2005?",
+    "predicted": "E",
+    "gold": "85%",
+    "score": 0,
+    "time_seconds": 7.35
+  },
+  {
+    "id": "patient_19_q9",
+    "question": "What was the total dose of contrast agent used during Mr. Nilsson's cardiac catheterization?",
+    "predicted": "D",
+    "gold": "105 ml Iomeron 350",
+    "score": 1,
+    "time_seconds": 7.33
+  },
+  {
+    "id": "patient_19_q10",
+    "question": "What was the finding regarding Mr. Nilsson's aortic valve during the cardiac catheterization?",
+    "predicted": "C",
+    "gold": "Atretic",
+    "score": 1,
+    "time_seconds": 7.34
+  },
+  {
+    "id": "patient_19_q11",
+    "question": "Regarding Mr. Nilsson, what was the primary reason for increasing Captopril dosage post Glenn procedure in 2006?",
+    "predicted": "A",
+    "gold": "Ventricular dysfunction",
+    "score": 1,
+    "time_seconds": 7.33
+  },
+  {
+    "id": "patient_19_q12",
+    "question": "What abnormality was noted in Mr. Nilsson's ECG on 11/20/2021?",
+    "predicted": "E",
+    "gold": "Intraventricular conduction disorder",
+    "score": 1,
+    "time_seconds": 7.32
+  },
+  {
+    "id": "patient_19_q13",
+    "question": "How did the dosage of Captopril change from Mr. Nilsson's admission on 01/20/05 to his discharge on 02/02/05?",
+    "predicted": "C",
+    "gold": "Remained the same at 2 mg",
+    "score": 1,
+    "time_seconds": 7.32
+  },
+  {
+    "id": "patient_19_q14",
+    "question": "Which medication was added to Mr. Nilsson's regimen upon discharge on 01/27/2005?",
+    "predicted": "D",
+    "gold": "Iron Supplement",
+    "score": 0,
+    "time_seconds": 7.33
+  },
+  {
+    "id": "patient_19_q15",
+    "question": "How did the dosage of Aspirin change from Mr. Nilsson's medication regimen in 2005 to 2008?",
+    "predicted": "B",
+    "gold": "Increased from 10 mg to 25 mg.",
+    "score": 0,
+    "time_seconds": 7.33
+  },
+  {
+    "id": "patient_19_q16",
+    "question": "What can be inferred about Spironolactone in Mr. Nilsson's treatment from 2005 to 2008?",
+    "predicted": "A",
+    "gold": "It was not included in the medication regimen in March 2008.",
+    "score": 1,
+    "time_seconds": 7.33
+  },
+  {
+    "id": "patient_19_q17",
+    "question": "How did Mr. Nilsson's calcium levels develop over the course of time?",
+    "predicted": "A",
+    "gold": "Highest in July 2008",
+    "score": 0,
+    "time_seconds": 7.33
+  },
+  {
+    "id": "patient_19_q18",
+    "question": "Mr. Nilsson's Gamma-GT levels showed which change from March 2008 to July 2008?",
+    "predicted": "C",
+    "gold": "Decreased significantly.",
+    "score": 1,
+    "time_seconds": 7.33
+  },
+  {
+    "id": "patient_19_q19",
+    "question": "Please select the correct chronological order of imaging examinations that Mr. Nilsson received: ",
+    "predicted": "E",
+    "gold": "Echocardiography < Chest X-ray < Echocardiography < Echocardiography  < Echocardiography <  Abdominal Ultrasound < Cardiac Angiography and Catheterization < Abdominal Ultrasound < Cardiac MRI",
+    "score": 1,
+    "time_seconds": 7.45
+  },
+  {
+    "id": "patient_20_q0",
+    "question": "Which immunoglobulin class showed a complete deficiency in Mrs. Sanders?",
+    "predicted": "C",
+    "gold": "IgG",
+    "score": 1,
+    "time_seconds": 7.02
+  },
+  {
+    "id": "patient_20_q1",
+    "question": "As of 2016, how long had Mrs. Sanders experienced recurrent respiratory infections?",
+    "predicted": "C",
+    "gold": "3 years",
+    "score": 1,
+    "time_seconds": 6.86
+  },
+  {
+    "id": "patient_20_q2",
+    "question": "Which medication was initiated for Mrs. Sanders in 2016 for her condition?",
+    "predicted": "A",
+    "gold": "Hizentra 20%",
+    "score": 1,
+    "time_seconds": 6.86
+  },
+  {
+    "id": "patient_20_q3",
+    "question": "What was Mrs. Sanders' sodium level as per the lab results in October 2017?",
+    "predicted": "A",
+    "gold": "143 mEq/L",
+    "score": 0,
+    "time_seconds": 6.86
+  },
+  {
+    "id": "patient_20_q4",
+    "question": "What additional therapy was discussed for Mr. Sanders due to skin hardening at injection sites in 2017?",
+    "predicted": "A",
+    "gold": "Slower infusion time",
+    "score": 1,
+    "time_seconds": 6.85
+  },
+  {
+    "id": "patient_20_q5",
+    "question": "As per Mrs. Sanders' abdominal ultrasound on 03/04/2017, what abnormality was observed?",
+    "predicted": "A",
+    "gold": "Retroperitoneal lymphadenopathy",
+    "score": 1,
+    "time_seconds": 6.86
+  },
+  {
+    "id": "patient_20_q6",
+    "question": "As of 2016, what was Mrs. Sanders' primary  complaint?",
+    "predicted": "A",
+    "gold": "Recurrent respiratory infections",
+    "score": 1,
+    "time_seconds": 6.86
+  },
+  {
+    "id": "patient_20_q7",
+    "question": "In 2019, what treatment was continued for Mrs. Sanders despite gastrointestinal issues?",
+    "predicted": "C",
+    "gold": "Subcutaneous immunoglobulin therapy",
+    "score": 1,
+    "time_seconds": 6.87
+  },
+  {
+    "id": "patient_20_q8",
+    "question": "What was an important finding from Mrs. Sanders' liver biopsy in 2023?",
+    "predicted": "B",
+    "gold": "Nodular regenerative hyperplasia",
+    "score": 1,
+    "time_seconds": 6.86
+  },
+  {
+    "id": "patient_20_q9",
+    "question": "What was the result of Mrs. Sanders' capsule endoscopy in 2023?",
+    "predicted": "C",
+    "gold": "Hyperemia and blurry vascular pattern",
+    "score": 1,
+    "time_seconds": 6.87
+  },
+  {
+    "id": "patient_20_q10",
+    "question": "What significant finding was noted in Mrs. Sanders' CT scan in 2021?",
+    "predicted": "B",
+    "gold": "Intrapulmonary densities concurrent with atypical pnemonia",
+    "score": 1,
+    "time_seconds": 6.89
+  },
+  {
+    "id": "patient_20_q11",
+    "question": "What were Mrs. Sanders' serum Immunoglobulin G levels upon her discharge in October 2017?",
+    "predicted": "A",
+    "gold": "1025 mg/dL",
+    "score": 0,
+    "time_seconds": 6.87
+  },
+  {
+    "id": "patient_20_q12",
+    "question": "Which of the following was NOT a component of Mrs. Sanders' lab results in October 2017?",
+    "predicted": "D",
+    "gold": "Normal CRP",
+    "score": 1,
+    "time_seconds": 6.87
+  },
+  {
+    "id": "patient_20_q13",
+    "question": "In March 2023, what was observed during Mrs. Sanders' esophagogastroduodenoscopy (EGD)?",
+    "predicted": "B",
+    "gold": "Erythematous Antral Gastritis",
+    "score": 1,
+    "time_seconds": 6.88
+  },
+  {
+    "id": "patient_20_q14",
+    "question": "Between 03/04/2017 and 10/06/2017, how did Mrs. Sanders' Immunoglobulin G (IgG) levels change?",
+    "predicted": "C",
+    "gold": "Increased significantly",
+    "score": 1,
+    "time_seconds": 6.89
+  },
+  {
+    "id": "patient_20_q15",
+    "question": "Comparing 10/09/2016 and 03/04/2017 lab results, Mrs. Sanders' Gamma-Globulin in Serum percentage:",
+    "predicted": "A",
+    "gold": "Stayed the same",
+    "score": 1,
+    "time_seconds": 6.87
+  },
+  {
+    "id": "patient_20_q16",
+    "question": "From 10/09/2016 to 03/04/2017, how did Mrs. Sanders' \u00df-2-Microglobulin levels change?",
+    "predicted": "C",
+    "gold": "Stayed the same",
+    "score": 0,
+    "time_seconds": 6.88
+  },
+  {
+    "id": "patient_20_q17",
+    "question": "How did Mrs. Sanders' platelet count on 11/15/2019 compare to her platelet count on 03/04/2017?",
+    "predicted": "C",
+    "gold": "Decreased significantly",
+    "score": 1,
+    "time_seconds": 6.87
+  },
+  {
+    "id": "patient_20_q18",
+    "question": "Please select the correct chronological order of radiological imaging studies Mrs. Sanders received: ",
+    "predicted": "E",
+    "gold": "Chest X-ray < Abdominal Ultrasound < CT Scan of Chest/Abdomen/Pelvis < Abdominal Ultrasound  < Abdominal MRI",
+    "score": 1,
+    "time_seconds": 6.91
+  },
+  {
+    "id": "patient_20_q19",
+    "question": "Which of the following findings were noted in Mrs. Sanders' esophagogastroduodenoscopy (EGD) report from 04/01/2023?",
+    "predicted": "A",
+    "gold": "Unremarkable mucosa in the bulb and descending part of the duodenum.",
+    "score": 1,
+    "time_seconds": 6.87
+  }
+]

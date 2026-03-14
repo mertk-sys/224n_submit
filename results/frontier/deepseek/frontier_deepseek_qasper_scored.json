@@ -1,0 +1,1418 @@
+{
+  "model": "deepseek-chat",
+  "benchmark": "qasper",
+  "timestamp": "2026-03-14T00:15:55.639558",
+  "num_questions": 100,
+  "total_input_tokens": 475682,
+  "total_output_tokens": 3143,
+  "total_cost_usd": 0.0675,
+  "scores": {
+    "metric_name": "Answer F1",
+    "metric_value": 0.5192,
+    "metric_value_percent": 51.92,
+    "num_correct": 90,
+    "num_total": 100
+  },
+  "predictions": [
+    {
+      "id": "b6f15fb6279b82e34a5bf4828b7b5ddabfdf1d54",
+      "question": "which multilingual approaches do they compare with?",
+      "gold_answer": "BIBREF19, BIBREF20",
+      "prediction": "multilingual NMT (MNMT)",
+      "input_tokens": 5432,
+      "output_tokens": 8,
+      "cost": 0.0007627200000000002,
+      "all_gold_answers": [
+        "BIBREF19, BIBREF20",
+        "multilingual NMT (MNMT) BIBREF19"
+      ],
+      "score": 0.8571
+    },
+    {
+      "id": "f5e6f43454332e0521a778db0b769481e23e7682",
+      "question": "what are the pivot-based baselines?",
+      "gold_answer": "pivoting, pivoting$_{\\rm m}$",
+      "prediction": "The pivot-based baselines are \"pivoting\" and \"pivot-synthetic.\"",
+      "input_tokens": 5432,
+      "output_tokens": 18,
+      "cost": 0.0007655200000000001,
+      "all_gold_answers": [
+        "pivoting, pivoting$_{\\rm m}$",
+        "firstly translates a source language into the pivot language which is later translated to the target language"
+      ],
+      "score": 0.2222
+    },
+    {
+      "id": "9a05a5f4351db75da371f7ac12eb0b03607c4b87",
+      "question": "which datasets did they experiment with?",
+      "gold_answer": "Europarl, MultiUN",
+      "prediction": "Europarl and MultiUN.",
+      "input_tokens": 5431,
+      "output_tokens": 7,
+      "cost": 0.0007623,
+      "all_gold_answers": [
+        "Europarl, MultiUN",
+        "Europarl BIBREF31, MultiUN BIBREF32"
+      ],
+      "score": 0.8
+    },
+    {
+      "id": "5eda469a8a77f028d0c5f1acd296111085614537",
+      "question": "what language pairs are explored?",
+      "gold_answer": "De-En, En-Fr, Fr-En, En-Es, Ro-En, En-De, Ar-En, En-Ru",
+      "prediction": "The paper explores zero-shot translation for language pairs where there is no direct parallel data, using a pivot language. Specifically, the experiments are conducted on:\n\n1. **Europarl dataset**: French-English-Spanish (Fr-En-Es), German-English-French (De-En-Fr), and Romanian-English-German (Ro-En-De), with English as the pivot.\n2. **MultiUN dataset**: English (pivot) with Arabic (Ar), Spanish (Es), and Russian (Ru), evaluating mutual translation between Ar, Es, and Ru (six zero-shot directions: Ar\u2194Es, Ar\u2194Ru, Es\u2194Ru).",
+      "input_tokens": 5430,
+      "output_tokens": 133,
+      "cost": 0.0007974400000000001,
+      "all_gold_answers": [
+        "De-En, En-Fr, Fr-En, En-Es, Ro-En, En-De, Ar-En, En-Ru",
+        "French-English-Spanish (Fr-En-Es), German-English-French (De-En-Fr) and Romanian-English-German (Ro-En-De), Arabic (Ar), Spanish (Es), and Russian (Ru), and mutual translation between themselves constitutes six zero-shot translation"
+      ],
+      "score": 0.4884
+    },
+    {
+      "id": "18c5d366b1da8447b5404eab71f4cc658ba12e6f",
+      "question": "what ner models were evaluated?",
+      "gold_answer": "Stanford NER, spaCy 2.0 , recurrent model with a CRF top layer",
+      "prediction": "The paper evaluated three NER models: Stanford NER, spaCy 2.0, and a recurrent model (Char-biLSTM+biLSTM+CRF) based on Guillaume Genthial's implementation.",
+      "input_tokens": 3931,
+      "output_tokens": 45,
+      "cost": 0.00056294,
+      "all_gold_answers": [
+        "Stanford NER, spaCy 2.0 , recurrent model with a CRF top layer",
+        "Stanford NER, spaCy 2.0, recurrent model with a CRF top layer"
+      ],
+      "score": 0.4286
+    },
+    {
+      "id": "b5e4866f0685299f1d7af267bbcc4afe2aab806f",
+      "question": "what is the source of the news sentences?",
+      "gold_answer": "ilur.am",
+      "prediction": "ilur.am",
+      "input_tokens": 3934,
+      "output_tokens": 3,
+      "cost": 0.0005516000000000001,
+      "all_gold_answers": [
+        "ilur.am",
+        "links between Wikipedia articles to generate sequences of named-entity annotated tokens"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "1f085b9bb7bfd0d6c8cba1a9d73f08fcf2da7590",
+      "question": "did they use a crowdsourcing platform for manual annotations?",
+      "gold_answer": "No",
+      "prediction": "No",
+      "input_tokens": 3936,
+      "output_tokens": 1,
+      "cost": 0.00055132,
+      "all_gold_answers": [
+        "No",
+        "No"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "b6ae8e10c6a0d34c834f18f66ab730b670fb528c",
+      "question": "what are the topics pulled from Reddit?",
+      "gold_answer": "politics, business, science, and AskReddit, and 1000 additional posts from the Reddit frontpage. ",
+      "prediction": "politics, business, science, AskReddit, DebateAChristian, ukpolitics, photography, homebrewing, cringepics, SubredditDrama, Libertarianism, Anarcho_Capitalism, ronpaul, guns, economy, Bitcoin, socialism, technology, UpliftingNews, photoshopbattles, firstworldanarchist, millionairemakers, IAmA",
+      "input_tokens": 5690,
+      "output_tokens": 84,
+      "cost": 0.00082012,
+      "all_gold_answers": [
+        "politics, business, science, and AskReddit, and 1000 additional posts from the Reddit frontpage. ",
+        "training data has posts from politics, business, science and other popular topics; the trained model is applied to millions of unannotated posts on all of Reddit"
+      ],
+      "score": 0.2286
+    },
+    {
+      "id": "a87a009c242d57c51fc94fe312af5e02070f898b",
+      "question": "What predictive model do they build?",
+      "gold_answer": "logistic regression models",
+      "prediction": "The predictive model they build is a logistic regression classifier that predicts dogmatism in comments using features including unigram bag-of-words (BOW), sentiment signals (SENT), and linguistic features (LING) from LIWC categories.",
+      "input_tokens": 5688,
+      "output_tokens": 47,
+      "cost": 0.0008094800000000001,
+      "all_gold_answers": [
+        "logistic regression models",
+        "logistic regression models based on unigram bag-of-words features (BOW), sentiment signals (SENT), the linguistic features from our earlier analyses (LING), and combinations of these features."
+      ],
+      "score": 0.5283
+    },
+    {
+      "id": "ef4dba073d24042f24886580ae77add5326f2130",
+      "question": "What accuracy does the proposed system achieve?",
+      "gold_answer": "F1 scores of 85.99 on the DL-PS data,  75.15 on the EC-MT data and 71.53 on the EC-UQ data ",
+      "prediction": "The paper does not report accuracy; it reports entity-level Precision (P), Recall (R), and F1 value. The proposed system (ALCrowd) achieves F1 scores of +1.08, +1.24, and +2.38 improvements over the LSTM-CRF baseline on the DL-PS, EC-MT, and EC-UQ datasets, respectively, but the exact F1 values are not provided in the text.",
+      "input_tokens": 8238,
+      "output_tokens": 92,
+      "cost": 0.0011790800000000003,
+      "all_gold_answers": [
+        "F1 scores of 85.99 on the DL-PS data,  75.15 on the EC-MT data and 71.53 on the EC-UQ data ",
+        "F1 of 85.99 on the DL-PS dataset (dialog domain); 75.15 on EC-MT and 71.53 on EC-UQ (e-commerce domain)"
+      ],
+      "score": 0.2581
+    },
+    {
+      "id": "2df4a045a9cd7b44874340b6fdf9308d3c55327a",
+      "question": "What crowdsourcing platform is used?",
+      "gold_answer": "Unanswerable",
+      "prediction": "Unanswerable",
+      "input_tokens": 8237,
+      "output_tokens": 3,
+      "cost": 0.00115402,
+      "all_gold_answers": [
+        "Unanswerable",
+        "They did not use any platform, instead they hired undergraduate students to do the annotation."
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "a313e98994fc039a82aa2447c411dda92c65a470",
+      "question": "How do they match words before reordering them?",
+      "gold_answer": "Unanswerable",
+      "prediction": "They use a bilingual dictionary (Google Translate word translation) to translate each word in the source language into English.",
+      "input_tokens": 2996,
+      "output_tokens": 22,
+      "cost": 0.00042560000000000005,
+      "all_gold_answers": [
+        "Unanswerable",
+        "CFILT-preorder system"
+      ],
+      "score": 0.0
+    },
+    {
+      "id": "37861be6aecd9242c4fdccdfcd06e48f3f1f8f81",
+      "question": "On how many language pairs do they show that preordering assisting language sentences helps translation quality?",
+      "gold_answer": "5",
+      "prediction": "5",
+      "input_tokens": 3004,
+      "output_tokens": 1,
+      "cost": 0.00042084000000000007,
+      "all_gold_answers": [
+        "5",
+        "Bengali, Gujarati, Marathi, Malayalam and Tamil are the primary source languages, and translation from these to Hindi constitute the child tasks."
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "7e62a53823aba08bc26b2812db016f5ce6159565",
+      "question": "Which dataset(s) do they experiment with?",
+      "gold_answer": "IITB English-Hindi parallel corpus BIBREF22, ILCI English-Hindi parallel corpus",
+      "prediction": "The IITB English-Hindi parallel corpus and the ILCI (Indian Language Corpora Initiative) multilingual parallel corpus.",
+      "input_tokens": 2995,
+      "output_tokens": 25,
+      "cost": 0.0004263,
+      "all_gold_answers": [
+        "IITB English-Hindi parallel corpus BIBREF22, ILCI English-Hindi parallel corpus",
+        "IITB English-Hindi parallel corpus, ILCI English-Hindi parallel corpus"
+      ],
+      "score": 0.6667
+    },
+    {
+      "id": "9eabb54c2408dac24f00f92cf1061258c7ea2e1a",
+      "question": "Which information about text structure is included in the corpus?",
+      "gold_answer": "paragraphs, lines, Information on physical page segmentation (for PDFs only), paragraph segmentation, and line segmentation",
+      "prediction": "The corpus includes information on paragraphs and lines as part of text structure.",
+      "input_tokens": 3625,
+      "output_tokens": 14,
+      "cost": 0.0005114200000000001,
+      "all_gold_answers": [
+        "paragraphs, lines, Information on physical page segmentation (for PDFs only), paragraph segmentation, and line segmentation",
+        "paragraph, lines, textspan element (paragraph segmentation, line segmentation, Information on physical page segmentation(for PDF only))"
+      ],
+      "score": 0.3704
+    },
+    {
+      "id": "3d013f15796ae7fed5272183a166c45f16e24e39",
+      "question": "Which information about typography is included in the corpus?",
+      "gold_answer": "font type, font style, Information on the font type and font style (e.g., italics, bold print) of a token and its position on the physical page",
+      "prediction": "The corpus includes information on font type and font style (e.g., boldface, italics).",
+      "input_tokens": 3625,
+      "output_tokens": 20,
+      "cost": 0.0005131000000000001,
+      "all_gold_answers": [
+        "font type, font style, Information on the font type and font style (e.g., italics, bold print) of a token and its position on the physical page",
+        "font type and font style (e.g., italics, bold print) of a token and its position on the physical page (for PDFs only) was specified as attributes to the token elements of the tokens layer, A separate fonts layer was introduced to preserve detailed information on the font configurations referenced in the tokens layer"
+      ],
+      "score": 0.5143
+    },
+    {
+      "id": "9ee07edc371e014df686ced4fb0c3a7b9ce3d5dc",
+      "question": "On which benchmarks they achieve the state of the art?",
+      "gold_answer": "SimpleQuestions, WebQSP",
+      "prediction": "The paper achieves state-of-the-art results on the SimpleQuestions and WebQSP (WebQuestions) benchmarks for the KBQA end task.",
+      "input_tokens": 6644,
+      "output_tokens": 28,
+      "cost": 0.000938,
+      "all_gold_answers": [
+        "SimpleQuestions, WebQSP",
+        "WebQSP, SimpleQuestions"
+      ],
+      "score": 0.25
+    },
+    {
+      "id": "d3aa0449708cc861a51551b128d73e11d62207d2",
+      "question": "What they use in their propsoed framework?",
+      "gold_answer": "break the relation names into word sequences,  relation-level and word-level relation representations, bidirectional LSTMs (BiLSTMs),  residual learning method",
+      "prediction": "HR-BiLSTM (Hierarchical Residual BiLSTM)",
+      "input_tokens": 6643,
+      "output_tokens": 13,
+      "cost": 0.00093366,
+      "all_gold_answers": [
+        "break the relation names into word sequences,  relation-level and word-level relation representations, bidirectional LSTMs (BiLSTMs),  residual learning method",
+        "break the relation names into word sequences for question-relation matching, build both relation-level and word-level relation representations, use deep bidirectional LSTMs (BiLSTMs) to learn different levels of question representations, residual learning method for sequence matching, a simple KBQA implementation composed of two-step relation detection"
+      ],
+      "score": 0.0952
+    },
+    {
+      "id": "cfbec1ef032ac968560a7c76dec70faf1269b27c",
+      "question": "What does KBQA abbreviate for",
+      "gold_answer": "Knowledge Base Question Answering",
+      "prediction": "Knowledge Base Question Answering",
+      "input_tokens": 6641,
+      "output_tokens": 5,
+      "cost": 0.0009311400000000001,
+      "all_gold_answers": [
+        "Knowledge Base Question Answering",
+        "Knowledge Base Question Answering "
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "c0e341c4d2253eb42c8840381b082aae274eddad",
+      "question": "What is te core component for KBQA?",
+      "gold_answer": "answer questions by obtaining information from KB tuples ",
+      "prediction": "The core component for KBQA is the relation detection model.",
+      "input_tokens": 6642,
+      "output_tokens": 12,
+      "cost": 0.0009332400000000001,
+      "all_gold_answers": [
+        "answer questions by obtaining information from KB tuples ",
+        "hierarchical matching between questions and relations with residual learning"
+      ],
+      "score": 0.0
+    },
+    {
+      "id": "1ec152119cf756b16191b236c85522afeed11f59",
+      "question": "What experiments are proposed to test that upper layers produce context-specific embeddings?",
+      "gold_answer": "They measure self-similarity, intra-sentence similarity and maximum explainable variance of the embeddings in the upper layers.",
+      "prediction": "The paper measures context-specificity using self-similarity (Definition 1). The experiment involves calculating the average self-similarity of uniformly randomly sampled words in each layer of BERT, ELMo, and GPT-2. The finding that self-similarity decreases in higher layers indicates that upper layers produce more context-specific representations.",
+      "input_tokens": 5971,
+      "output_tokens": 67,
+      "cost": 0.0008547000000000001,
+      "all_gold_answers": [
+        "They measure self-similarity, intra-sentence similarity and maximum explainable variance of the embeddings in the upper layers.",
+        "They plot the average cosine similarity between uniformly random words increases exponentially from layers 8 through 12.  \nThey plot the average self-similarity of uniformly randomly sampled words in each layer of BERT, ELMo, and GPT-2 and shown that the higher layer produces more context-specific embeddings.\nThey plot that word representations in a sentence become more context-specific in upper layers, they drift away from one another."
+      ],
+      "score": 0.495
+    },
+    {
+      "id": "891c2001d6baaaf0da4e65b647402acac621a7d2",
+      "question": "How do they calculate a static embedding for each word?",
+      "gold_answer": "They use the first principal component of a word's contextualized representation in a given layer as its static embedding.",
+      "prediction": "They calculate a static embedding for each word by taking the first principal component (PC) of its contextualized representations in a given layer.",
+      "input_tokens": 5968,
+      "output_tokens": 27,
+      "cost": 0.0008430800000000001,
+      "all_gold_answers": [
+        "They use the first principal component of a word's contextualized representation in a given layer as its static embedding.",
+        " by taking the first principal component (PC) of its contextualized representations in a given layer"
+      ],
+      "score": 0.7879
+    },
+    {
+      "id": "66c96c297c2cffdf5013bab5e95b59101cb38655",
+      "question": "What is the performance of BERT on the task?",
+      "gold_answer": "F1 scores are:\nHUBES-PHI: Detection(0.965), Classification relaxed (0.95), Classification strict (0.937)\nMedoccan: Detection(0.972), Classification (0.967)",
+      "prediction": "BERT outperforms other systems on the NUBes-PHI dataset, achieving higher recall and F1-score. On the MEDDOCAN dataset, BERT falls 0.3 F1-score points behind the winning system but would have achieved second place.",
+      "input_tokens": 6096,
+      "output_tokens": 51,
+      "cost": 0.00086772,
+      "all_gold_answers": [
+        "F1 scores are:\nHUBES-PHI: Detection(0.965), Classification relaxed (0.95), Classification strict (0.937)\nMedoccan: Detection(0.972), Classification (0.967)",
+        "BERT remains only 0.3 F1-score points behind, and would have achieved the second position among all the MEDDOCAN shared task competitors. Taking into account that only 3% of the gold labels remain incorrectly annotated,  Table "
+      ],
+      "score": 0.3607
+    },
+    {
+      "id": "6b53e1f46ae4ba9b75117fc6e593abded89366be",
+      "question": "What are the other algorithms tested?",
+      "gold_answer": "NER model, CRF classifier trained with sklearn-crfsuite, classifier has been developed that consists of regular-expressions and dictionary look-up",
+      "prediction": "The other algorithms tested are: a rule-based baseline using regular-expressions and dictionary look-ups, a Conditional Random Fields (CRF) classifier, and a spaCy entity tagger.",
+      "input_tokens": 6092,
+      "output_tokens": 37,
+      "cost": 0.00086324,
+      "all_gold_answers": [
+        "NER model, CRF classifier trained with sklearn-crfsuite, classifier has been developed that consists of regular-expressions and dictionary look-up",
+        "As the simplest baseline, a sensitive data recogniser and classifier, Conditional Random Fields (CRF), spaCy "
+      ],
+      "score": 0.4848
+    },
+    {
+      "id": "c0bee6539eb6956a7347daa9d2419b367bd02064",
+      "question": "Does BERT reach the best performance among all the algorithms compared?",
+      "gold_answer": "No",
+      "prediction": "Yes",
+      "input_tokens": 6098,
+      "output_tokens": 1,
+      "cost": 0.000854,
+      "all_gold_answers": [
+        "No",
+        "No"
+      ],
+      "score": 0.0
+    },
+    {
+      "id": "3de0487276bb5961586acc6e9f82934ef8cb668c",
+      "question": "What are the clinical datasets used in the paper?",
+      "gold_answer": "MEDDOCAN, NUBes-PHI",
+      "prediction": "The clinical datasets used in the paper are NUBes-PHI (NUBes with Personal Health Information) and the MEDDOCAN corpus.",
+      "input_tokens": 6095,
+      "output_tokens": 29,
+      "cost": 0.0008614200000000001,
+      "all_gold_answers": [
+        "MEDDOCAN, NUBes-PHI",
+        "MEDDOCAN, NUBes "
+      ],
+      "score": 0.2353
+    },
+    {
+      "id": "113d791df6fcfc9cecfb7b1bebaf32cc2e4402ab",
+      "question": "how is model compactness measured?",
+      "gold_answer": "Using file size on disk",
+      "prediction": "Model compactness is measured by comparing the file sizes of the models: LangID-High is 15.4 MB, while the combined wFST high resource models are 197.5 MB.",
+      "input_tokens": 4266,
+      "output_tokens": 41,
+      "cost": 0.0006087200000000001,
+      "all_gold_answers": [
+        "Using file size on disk",
+        "15.4 MB"
+      ],
+      "score": 0.16
+    },
+    {
+      "id": "0752d71a0a1f73b3482a888313622ce9e9870d6e",
+      "question": "what was the baseline?",
+      "gold_answer": "system presented by deri2016grapheme",
+      "prediction": "The baseline was the system presented by deri2016grapheme, identified in the results as wFST.",
+      "input_tokens": 4264,
+      "output_tokens": 25,
+      "cost": 0.0006039600000000001,
+      "all_gold_answers": [
+        "system presented by deri2016grapheme",
+        "wFST"
+      ],
+      "score": 0.5333
+    },
+    {
+      "id": "55c8f7acbfd4f5cde634aaecd775b3bb32e9ffa3",
+      "question": "what evaluation metrics were used?",
+      "gold_answer": "Phoneme Error Rate (PER), Word Error Rate (WER), Word Error Rate 100 (WER 100)",
+      "prediction": "The evaluation metrics used were Phoneme Error Rate (PER), Word Error Rate (WER), and Word Error Rate 100 (WER 100).",
+      "input_tokens": 4265,
+      "output_tokens": 31,
+      "cost": 0.00060578,
+      "all_gold_answers": [
+        "Phoneme Error Rate (PER), Word Error Rate (WER), Word Error Rate 100 (WER 100)",
+        "PER, WER, WER 100"
+      ],
+      "score": 0.8485
+    },
+    {
+      "id": "4eaf9787f51cd7cdc45eb85cf223d752328c6ee4",
+      "question": "what datasets did they use?",
+      "gold_answer": "the Carnegie Mellon Pronouncing Dictionary BIBREF12, the multilingual pronunciation corpus collected by deri2016grapheme , ranscriptions extracted from Wiktionary",
+      "prediction": "The multilingual pronunciation corpus collected by deri2016grapheme, consisting of spelling\u2013pronunciation pairs extracted from Wiktionary.",
+      "input_tokens": 4265,
+      "output_tokens": 26,
+      "cost": 0.0006043800000000001,
+      "all_gold_answers": [
+        "the Carnegie Mellon Pronouncing Dictionary BIBREF12, the multilingual pronunciation corpus collected by deri2016grapheme , ranscriptions extracted from Wiktionary",
+        "multilingual pronunciation corpus collected by deri2016grapheme"
+      ],
+      "score": 0.6429
+    },
+    {
+      "id": "fb2b536dc8e442dffab408db992b971e86548158",
+      "question": "What is the interannotator agreement for the human evaluation?",
+      "gold_answer": "Unanswerable",
+      "prediction": "Unanswerable",
+      "input_tokens": 4929,
+      "output_tokens": 3,
+      "cost": 0.0006909,
+      "all_gold_answers": [
+        "Unanswerable",
+        "Unanswerable"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "31735ec3d83c40b79d11df5c34154849aeb3fb47",
+      "question": "Who were the human evaluators used?",
+      "gold_answer": "20 evaluators were recruited from our institution and asked to each perform 20 annotations",
+      "prediction": "20 evaluators were recruited from our institution.",
+      "input_tokens": 4925,
+      "output_tokens": 9,
+      "cost": 0.00069202,
+      "all_gold_answers": [
+        "20 evaluators were recruited from our institution and asked to each perform 20 annotations",
+        "20 annotatos from author's institution"
+      ],
+      "score": 0.6667
+    },
+    {
+      "id": "10d450960907091f13e0be55f40bcb96f44dd074",
+      "question": "Is the template-based model realistic?  ",
+      "gold_answer": "Yes",
+      "prediction": "Yes",
+      "input_tokens": 4925,
+      "output_tokens": 1,
+      "cost": 0.00068978,
+      "all_gold_answers": [
+        "Yes",
+        "Yes"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "b5608076d91450b0d295ad14c3e3a90d7e168d0e",
+      "question": "Is the student reflection data very different from the newspaper data?  ",
+      "gold_answer": "Yes",
+      "prediction": "Yes",
+      "input_tokens": 4930,
+      "output_tokens": 1,
+      "cost": 0.00069048,
+      "all_gold_answers": [
+        "Yes",
+        "Yes"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "c21b87c97d1afac85ece2450ee76d01c946de668",
+      "question": "What is the recent abstractive summarization method in this paper?",
+      "gold_answer": "pointer networks with coverage mechanism (PG-net)",
+      "prediction": "pointer networks with coverage mechanism (PG-net)",
+      "input_tokens": 4930,
+      "output_tokens": 9,
+      "cost": 0.0006927200000000001,
+      "all_gold_answers": [
+        "pointer networks with coverage mechanism (PG-net)",
+        " pointer networks with coverage mechanism (PG-net)BIBREF0"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "d087539e6a38c42f0a521ff2173ef42c0733878e",
+      "question": "Why are prior knowledge distillation techniques models are ineffective in producing student models with vocabularies different from the original teacher models?  ",
+      "gold_answer": "While there has been existing work on reducing NLP model vocabulary sizes BIBREF15, distillation techniques cannot utilize these, since they require the student and teacher models to share the same vocabulary and output space. This profoundly limits their potential to further reduce model sizes.",
+      "prediction": "Prior knowledge distillation techniques are ineffective in producing student models with vocabularies different from the teacher models because they \"require the student and teacher models to share the same vocabulary and output space.\"",
+      "input_tokens": 4779,
+      "output_tokens": 37,
+      "cost": 0.00067942,
+      "all_gold_answers": [
+        "While there has been existing work on reducing NLP model vocabulary sizes BIBREF15, distillation techniques cannot utilize these, since they require the student and teacher models to share the same vocabulary and output space. This profoundly limits their potential to further reduce model sizes.",
+        "distillation techniques cannot utilize these, since they require the student and teacher models to share the same vocabulary and output space. This profoundly limits their potential to further reduce model sizes."
+      ],
+      "score": 0.5085
+    },
+    {
+      "id": "efe9bad55107a6be7704ed97ecce948a8ca7b1d2",
+      "question": "What state-of-the-art compression techniques were used in the comparison?",
+      "gold_answer": "baseline without knowledge distillation (termed NoKD), Patient Knowledge Distillation (PKD)",
+      "prediction": "The paper compares its approach with Patient Knowledge Distillation (PKD) from BIBREF34, which distills the 12-layer BERTBASE model into 3 and 6-layer BERT models by using the teacher model's hidden states.",
+      "input_tokens": 4767,
+      "output_tokens": 50,
+      "cost": 0.0006813800000000001,
+      "all_gold_answers": [
+        "baseline without knowledge distillation (termed NoKD), Patient Knowledge Distillation (PKD)",
+        "NoKD, PKD, BERTBASE teacher model"
+      ],
+      "score": 0.2424
+    },
+    {
+      "id": "71e4ba4e87e6596aeca187127c0d088df6570c57",
+      "question": "What evaluations methods do they take?",
+      "gold_answer": "Unanswerable",
+      "prediction": "The paper outlines several evaluation methods to detect stereotype-driven descriptions: a browser-based annotation tool for manual inspection, part-of-speech tagging to analyze adjective-noun patterns, and leveraging the Flickr30K Entities dataset to create a coreference graph and apply Louvain clustering to examine variation in referring expressions.",
+      "input_tokens": 2849,
+      "output_tokens": 60,
+      "cost": 0.00041566,
+      "all_gold_answers": [
+        "Unanswerable",
+        "Unanswerable"
+      ],
+      "score": 0.0
+    },
+    {
+      "id": "7561a968470a8936d10e1ba722d2f38b5a9a4d38",
+      "question": "What is the size of the dataset?",
+      "gold_answer": "30,000",
+      "prediction": "The Flickr30K dataset is a collection of over 30,000 images.",
+      "input_tokens": 2850,
+      "output_tokens": 16,
+      "cost": 0.00040348000000000006,
+      "all_gold_answers": [
+        "30,000",
+        "collection of over 30,000 images with 5 crowdsourced descriptions each"
+      ],
+      "score": 0.5556
+    },
+    {
+      "id": "6d4400f45bd97b812e946b8a682b018826e841f1",
+      "question": "Which methods are considered to find examples of biases and unwarranted inferences??",
+      "gold_answer": "spot patterns by just looking at a collection of images, tag all descriptions with part-of-speech information, I applied Louvain clustering",
+      "prediction": "The paper considers the following methods to find examples of biases and unwarranted inferences:\n\n1.  Using a browser-based annotation tool to manually leaf through images and descriptions to find interesting patterns.\n2.  Tagging all descriptions with part-of-speech information to see which adjectives are most commonly used for particular nouns.\n3.  Leveraging the structure of Flickr30K Entities to create a coreference graph, applying Louvain clustering to the graph, and examining the resulting clusters of expressions that refer to similar entities.",
+      "input_tokens": 2857,
+      "output_tokens": 104,
+      "cost": 0.0004291000000000001,
+      "all_gold_answers": [
+        "spot patterns by just looking at a collection of images, tag all descriptions with part-of-speech information, I applied Louvain clustering",
+        "Looking for adjectives marking the noun \"baby\" and also looking for most-common adjectives related to certain nouns using POS-tagging"
+      ],
+      "score": 0.2198
+    },
+    {
+      "id": "26c2e1eb12143d985e4fb50543cf0d1eb4395e67",
+      "question": "What biases are found in the dataset?",
+      "gold_answer": "Ethnic bias",
+      "prediction": "The paper identifies two main classes of biases in the Flickr30K dataset: **linguistic bias** and **unwarranted inferences**.\n\nSpecifically, the biases found include:\n1. **Sexist language** (e.g., marking gender when roles are inconsistent with traditional gender roles).\n2. **Ethnic/racial marking bias**: White is treated as the default (e.g., white babies are rarely marked), while black or Asian babies are frequently marked with ethnicity adjectives.\n3. **Unwarranted inferences**, which include:\n   - **Status/occupation** (e.g., assuming a male is a \"manager\").\n   - **Ethnicity/nationality** (e.g., labeling dark-skinned individuals as \"African-American\" regardless of location, or Asian-looking people as \"Chinese\" or \"Japanese\").\n   - **Event type** (e.g., assuming people at a gym are \"watching a game\").\n   - **Explanations** (providing reasons for actions, potentially linked to Stereotypic Explanatory Bias).\n   - **Relationships** (e.g., assuming older people with children are parents, or men and women are lovers).\n   - **Status/occupation guesses** (specific or general, like calling someone a \"graphics designer\").\n\nThese biases result in **stereotype-driven descriptions** that may propagate harmful stereotypes (e.g., women being less suited for leadership).",
+      "input_tokens": 2850,
+      "output_tokens": 289,
+      "cost": 0.00047992000000000005,
+      "all_gold_answers": [
+        "Ethnic bias",
+        "adjectives are used to create \u201cmore narrow labels [or subtypes] for individuals who do not fit with general social category expectations\u201d"
+      ],
+      "score": 0.093
+    },
+    {
+      "id": "f17ca24b135f9fe6bb25dc5084b13e1637ec7744",
+      "question": "What discourse relations does it work best/worst for?",
+      "gold_answer": "explicit discourse relations",
+      "prediction": "The paragraph-level neural network model works best for Expansion (Exp) and worst for Temporal (Temp) in implicit discourse relation recognition. Specifically, the full model achieves the highest F1-score for Expansion (61.42%) and the lowest for Temporal (33.33%) in the multi-way classification setting.",
+      "input_tokens": 5534,
+      "output_tokens": 61,
+      "cost": 0.0007918400000000001,
+      "all_gold_answers": [
+        "explicit discourse relations",
+        "Best: Expansion (Exp). Worst: Comparison (Comp)."
+      ],
+      "score": 0.186
+    },
+    {
+      "id": "bd5bd1765362c2d972a762ca12675108754aa437",
+      "question": "How much does this model improve state-of-the-art?",
+      "gold_answer": "the basic model yields good performance for recognizing explicit discourse relations as well, which is comparable with previous best result (92.05% macro F1-score and 93.09% accuracy as reported in BIBREF11 )., full paragraph-level neural network model achieves the best macro-average F1-score of 48.82% in predicting implicit discourse relations, which outperforms previous neural tensor network models (e.g., BIBREF18 ) by more than 2 percents and outperforms the best previous system BIBREF19 by 1 percent., Then we also created ensemble models by applying majority voting to combine results of ten runs. From table 5 , each ensemble model obtains performance improvements compared with single model. The full model achieves performance boosting of (51.84 - 48.82 = 3.02) and (94.17 - 93.21 = 0.96) in macro F1-scores for predicting implicit and explicit discourse relations respectively. ",
+      "prediction": "The full paragraph-level neural network model achieves a macro-average F1-score of 48.82% in predicting implicit discourse relations, which outperforms the best previous system by 1 percent.",
+      "input_tokens": 5534,
+      "output_tokens": 38,
+      "cost": 0.0007854000000000001,
+      "all_gold_answers": [
+        "the basic model yields good performance for recognizing explicit discourse relations as well, which is comparable with previous best result (92.05% macro F1-score and 93.09% accuracy as reported in BIBREF11 )., full paragraph-level neural network model achieves the best macro-average F1-score of 48.82% in predicting implicit discourse relations, which outperforms previous neural tensor network models (e.g., BIBREF18 ) by more than 2 percents and outperforms the best previous system BIBREF19 by 1 percent., Then we also created ensemble models by applying majority voting to combine results of ten runs. From table 5 , each ensemble model obtains performance improvements compared with single model. The full model achieves performance boosting of (51.84 - 48.82 = 3.02) and (94.17 - 93.21 = 0.96) in macro F1-scores for predicting implicit and explicit discourse relations respectively. ",
+        "1 percent"
+      ],
+      "score": 0.3194
+    },
+    {
+      "id": "d9b6c61fc6d29ad399d27b931b6cb7b1117b314a",
+      "question": "Where is a question generation model used?",
+      "gold_answer": "The question generation model provides each candidate answer with a score by measuring semantic relevance between the question and the generated question based on the semantics of the candidate answer. ",
+      "prediction": "A question generation model is used to generate a question based on the semantics of a candidate answer and to provide a score by measuring semantic relevance between the original question and the generated question.",
+      "input_tokens": 5490,
+      "output_tokens": 36,
+      "cost": 0.00077868,
+      "all_gold_answers": [
+        "The question generation model provides each candidate answer with a score by measuring semantic relevance between the question and the generated question based on the semantics of the candidate answer. ",
+        "framework consisting of both a question answering model and a question generation model"
+      ],
+      "score": 0.7308
+    },
+    {
+      "id": "d27438b11bc70e706431dda0af2b1c0b0d209f96",
+      "question": "Were any of these tasks evaluated in any previous work?",
+      "gold_answer": "Yes",
+      "prediction": "Yes",
+      "input_tokens": 2021,
+      "output_tokens": 1,
+      "cost": 0.00028322,
+      "all_gold_answers": [
+        "Yes",
+        "Yes"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "8d4ac4afbf5b14f412171729ceb5e822afcfa3f4",
+      "question": "Do they build a model to automatically detect demographic, lingustic or psycological dimensons of people?",
+      "gold_answer": "No",
+      "prediction": "No",
+      "input_tokens": 1932,
+      "output_tokens": 1,
+      "cost": 0.00027076000000000004,
+      "all_gold_answers": [
+        "No",
+        "No"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "3c93894c4baf49deacc6ed2a14ef5e0f13b7d96f",
+      "question": "Which demographic dimensions of people do they obtain?",
+      "gold_answer": "occupation, industry, profile information, language use, gender ",
+      "prediction": "gender and industry",
+      "input_tokens": 1919,
+      "output_tokens": 3,
+      "cost": 0.0002695,
+      "all_gold_answers": [
+        "occupation, industry, profile information, language use, gender ",
+        "density of users, gender distribution"
+      ],
+      "score": 0.4
+    },
+    {
+      "id": "07d15501a599bae7eb4a9ead63e9df3d55b3dc35",
+      "question": "How do they obtain psychological dimensions of people?",
+      "gold_answer": "using the Meaning Extraction Method",
+      "prediction": "They obtain psychological dimensions of people by creating maps for word categories that reflect psycholinguistic properties, using lexical resources like Linguistic Inquiry and Word Count (LIWC) which group words into categories such as \"Positive feelings.\" They also measure the usage of words related to people's core values using themes excavated via the Meaning Extraction Method (MEM) applied to a corpus of texts about personal values.",
+      "input_tokens": 1919,
+      "output_tokens": 77,
+      "cost": 0.00029022,
+      "all_gold_answers": [
+        "using the Meaning Extraction Method",
+        "Unanswerable"
+      ],
+      "score": 0.1212
+    },
+    {
+      "id": "99e78c390932594bd833be0f5c890af5c605d808",
+      "question": "What is the baseline?",
+      "gold_answer": "QA PGNet, Multi-decoder QA PGNet with lookup table embedding",
+      "prediction": "The baseline models are QA PGNet and Multi-decoder QA PGNet with lookup table embedding, along with naive baselines: \"Nearest Number\" for Dosage extraction and \"Random Top-3\" for Frequency extraction.",
+      "input_tokens": 6347,
+      "output_tokens": 45,
+      "cost": 0.0009011800000000001,
+      "all_gold_answers": [
+        "QA PGNet, Multi-decoder QA PGNet with lookup table embedding",
+        "QA PGNet and Multi-decoder QA PGNet"
+      ],
+      "score": 0.4865
+    },
+    {
+      "id": "861187338c5ad445b9acddba8f2c7688785667b1",
+      "question": "Is the data de-identified?",
+      "gold_answer": "Yes",
+      "prediction": "Yes",
+      "input_tokens": 6349,
+      "output_tokens": 1,
+      "cost": 0.00088914,
+      "all_gold_answers": [
+        "Yes",
+        "Yes"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "f161e6d5aecf8fae3a26374dcb3e4e1b40530c95",
+      "question": "What embeddings are used?",
+      "gold_answer": " simple lookup table embeddings learned from scratch, using high-performance contextual embeddings, which are ELMo BIBREF11, BERT BIBREF16 and ClinicalBERT BIBREF13",
+      "prediction": "The embeddings used are: lookup table embeddings, ELMo, BERT, and ClinicalBERT.",
+      "input_tokens": 6347,
+      "output_tokens": 19,
+      "cost": 0.0008939000000000001,
+      "all_gold_answers": [
+        " simple lookup table embeddings learned from scratch, using high-performance contextual embeddings, which are ELMo BIBREF11, BERT BIBREF16 and ClinicalBERT BIBREF13",
+        "ELMO BIBREF11, BERT BIBREF12 and ClinicalBERT BIBREF13"
+      ],
+      "score": 0.6
+    },
+    {
+      "id": "12c50dea84f9a8845795fa8b8c1679328bd66246",
+      "question": "What datasets did they use for evaluation?",
+      "gold_answer": "CSAT dataset, 20 newsgroups, Fisher Phase 1 corpus",
+      "prediction": "The paper used three datasets for evaluation: CSAT dataset for CSAT prediction, 20 newsgroups for topic identification, and Fisher Phase 1 corpus for topic identification.",
+      "input_tokens": 3641,
+      "output_tokens": 34,
+      "cost": 0.00051926,
+      "all_gold_answers": [
+        "CSAT dataset, 20 newsgroups, Fisher Phase 1 corpus",
+        "CSAT dataset , 20 newsgroups, Fisher Phase 1 corpus"
+      ],
+      "score": 0.5
+    },
+    {
+      "id": "0810b43404686ddfe4ca84783477ae300fdd2ea4",
+      "question": "On top of BERT does the RNN layer work better or the transformer layer?",
+      "gold_answer": "Transformer over BERT (ToBERT)",
+      "prediction": "ToBERT outperforms RoBERT on pre-trained BERT features and fine-tuned BERT features for all our tasks.",
+      "input_tokens": 3650,
+      "output_tokens": 24,
+      "cost": 0.00051772,
+      "all_gold_answers": [
+        "Transformer over BERT (ToBERT)",
+        "The transformer layer"
+      ],
+      "score": 0.2105
+    },
+    {
+      "id": "455d4ef8611f62b1361be4f6387b222858bb5e56",
+      "question": "How was this data collected?",
+      "gold_answer": "CrowdFlower",
+      "prediction": "The data was collected using the crowdsourcing platform CrowdFlower (CF). Workers were given a task to use a chat-like interface to help the system with a question randomly selected from the SimpleQuestions dataset. They communicated through a three-phase dialog discussing question paraphrase, explanation, and answer.",
+      "input_tokens": 3294,
+      "output_tokens": 58,
+      "cost": 0.00047740000000000006,
+      "all_gold_answers": [
+        "CrowdFlower",
+        "The crowdsourcing platform CrowdFlower was used to obtain natural dialog data that prompted the user to paraphrase, explain, and/or answer a question from a Simple questions BIBREF7 dataset. The CrowdFlower users were restricted to English-speaking countries to avoid dialogs  with poor English."
+      ],
+      "score": 0.4054
+    },
+    {
+      "id": "bc16ce6e9c61ae13d46970ebe6c4728a47f8f425",
+      "question": "What is the average length of dialog?",
+      "gold_answer": "4.49 turns",
+      "prediction": "The average length of dialog is 4.49 turns.",
+      "input_tokens": 3296,
+      "output_tokens": 12,
+      "cost": 0.0004648,
+      "all_gold_answers": [
+        "4.49 turns",
+        "4.5 turns per dialog (8533 turns / 1900 dialogs)"
+      ],
+      "score": 0.4444
+    },
+    {
+      "id": "1ff0fccf0dca95a6630380c84b0422bed854269a",
+      "question": "How are models evaluated in this human-machine communication game?",
+      "gold_answer": "by training an autocomplete system on 500K randomly sampled sentences from Yelp reviews",
+      "prediction": "Models are evaluated based on the efficiency and accuracy of the communication scheme. Efficiency is quantified by the retention rate of tokens (the fraction of tokens kept in the keywords). Accuracy is measured as the fraction of sentences generated by greedily decoding the model that exactly matches the target sentence.",
+      "input_tokens": 2583,
+      "output_tokens": 55,
+      "cost": 0.00037702,
+      "all_gold_answers": [
+        "by training an autocomplete system on 500K randomly sampled sentences from Yelp reviews",
+        "efficiency of a communication scheme $(q_{\\alpha },p_{\\beta })$ by the retention rate of tokens, which is measured as the fraction of tokens that are kept in the keywords, accuracy of a scheme is measured as the fraction of sentences generated by greedily decoding the model that exactly matches the target sentence"
+      ],
+      "score": 0.8095
+    },
+    {
+      "id": "3d7d865e905295d11f1e85af5fa89b210e3e9fdf",
+      "question": "How many participants were trying this communication game?",
+      "gold_answer": "100 ",
+      "prediction": "100",
+      "input_tokens": 2581,
+      "output_tokens": 1,
+      "cost": 0.00036162000000000005,
+      "all_gold_answers": [
+        "100 ",
+        "100 crowdworkers "
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "2ad4d3d222f5237ed97923640bc8e199409cbe52",
+      "question": "What user variations have been tested?",
+      "gold_answer": "completion times and accuracies ",
+      "prediction": "The paper tested user variations in a user study with 100 crowdworkers on Amazon Mechanical Turk (AMT). The variations involved users typing keywords for the autocomplete task and typing full sentences for the writing task. Specifically, users were shown alternating autocomplete and writing tasks across 50 sentences, and their completion times and accuracies were measured.",
+      "input_tokens": 2579,
+      "output_tokens": 68,
+      "cost": 0.0003801000000000001,
+      "all_gold_answers": [
+        "completion times and accuracies ",
+        "Unanswerable"
+      ],
+      "score": 0.1481
+    },
+    {
+      "id": "3fad42be0fb2052bb404b989cc7d58b440cd23a0",
+      "question": "What are the baselines used?",
+      "gold_answer": "Unif and Stopword",
+      "prediction": "The baselines used are \"Unif\" and \"Stopword.\"",
+      "input_tokens": 2579,
+      "output_tokens": 14,
+      "cost": 0.00036498000000000005,
+      "all_gold_answers": [
+        "Unif and Stopword",
+        "Unif and Stopword"
+      ],
+      "score": 0.6667
+    },
+    {
+      "id": "ee417fea65f9b1029455797671da0840c8c1abbe",
+      "question": "Do they use off-the-shelf NLP systems to build their assitant?",
+      "gold_answer": "No",
+      "prediction": "No",
+      "input_tokens": 8370,
+      "output_tokens": 1,
+      "cost": 0.0011720800000000003,
+      "all_gold_answers": [
+        "No",
+        "No"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "ca5a82b54cb707c9b947aa8445aac51ea218b23a",
+      "question": "How does the IPA label data after interacting with users?",
+      "gold_answer": "It defined a sequence labeling task to extract custom entities from user input and label the next action (out of 13  custom actions defined).",
+      "prediction": "The IPA system accumulates structured and labeled training data in the background. The assembled dialogues include: plain dialogues with unique indexes; plain Information Dictionary information (extracted entities); pairs of user requests and bot responses with dialogue- and turn-indexes; triples of (User Request, Next Action, Response); and for each dialogue state, the entities extracted from the user query along with their position in the utterance.",
+      "input_tokens": 8366,
+      "output_tokens": 81,
+      "cost": 0.00119392,
+      "all_gold_answers": [
+        "It defined a sequence labeling task to extract custom entities from user input and label the next action (out of 13  custom actions defined).",
+        "Plain dialogues with unique dialogue indexes, Plain Information Dictionary information (e.g., extracted entities) collected for the whole dialogue, Pairs of questions (i.e., user requests) and responses (i.e., bot responses), Triples in the form of (User Request, Next Action, Response)"
+      ],
+      "score": 0.6105
+    },
+    {
+      "id": "da55bd769721b878dd17f07f124a37a0a165db02",
+      "question": "What kind of repetitive and time-consuming activities does their assistant handle?",
+      "gold_answer": "Unanswerable",
+      "prediction": "The assistant handles repetitive and time-consuming activities such as gathering information on the topic (and sub-topic), examination mode and level, question number, and exact problem formulation from students at the beginning of every conversation.",
+      "input_tokens": 8368,
+      "output_tokens": 42,
+      "cost": 0.00118328,
+      "all_gold_answers": [
+        "Unanswerable",
+        " What kind of topic (or sub-topic) a student has a problem with, At which examination mode (i.e., quiz, chapter level training or exercise, section level training or exercise, or final examination) the student is working right now,  the exact question number and exact problem formulation"
+      ],
+      "score": 0.3611
+    },
+    {
+      "id": "feb448860918ef5b905bb25d7b855ba389117c1f",
+      "question": "How was the audio data gathered?",
+      "gold_answer": "Through the All India Radio new channel where actors read news.",
+      "prediction": "The audio data was gathered by crawling data from the All India Radio news channel from 2010 to 2019.",
+      "input_tokens": 3266,
+      "output_tokens": 24,
+      "cost": 0.00046396,
+      "all_gold_answers": [
+        "Through the All India Radio new channel where actors read news.",
+        " $\\textbf {All India Radio}$ news channel"
+      ],
+      "score": 0.4348
+    },
+    {
+      "id": "4bc2784be43d599000cb71d31928908250d4cef3",
+      "question": "What is the GhostVLAD approach?",
+      "gold_answer": "extension of the NetVLAD, adds Ghost clusters along with the NetVLAD clusters",
+      "prediction": "GhostVLAD is an extension of the NetVLAD approach that adds Ghost clusters along with the NetVLAD clusters. It works similarly to NetVLAD except it uses K+G clusters instead of K clusters, where G is the number of ghost clusters (typically 2-4). The ghost clusters are added to map noisy or irrelevant content into ghost clusters, which are then excluded during the feature aggregation stage. This causes noisy and unwanted features to be assigned less weight to the normal VLAD clusters, as the ghost clusters absorb most of their weight.",
+      "input_tokens": 3267,
+      "output_tokens": 110,
+      "cost": 0.00048818,
+      "all_gold_answers": [
+        "extension of the NetVLAD, adds Ghost clusters along with the NetVLAD clusters",
+        "An extension of NetVLAD which replaces hard assignment-based clustering with soft assignment-based clustering with the additon o fusing Ghost clusters to deal with noisy content."
+      ],
+      "score": 0.2198
+    },
+    {
+      "id": "75df70ce7aa714ec4c6456d0c51f82a16227f2cb",
+      "question": "Which 7 Indian languages do they experiment with?",
+      "gold_answer": "Hindi, English, Kannada, Telugu, Assamese, Bengali and Malayalam",
+      "prediction": "Kannada, Hindi, Telugu, Malayalam, Bengali, and English.",
+      "input_tokens": 3269,
+      "output_tokens": 17,
+      "cost": 0.00046242000000000006,
+      "all_gold_answers": [
+        "Hindi, English, Kannada, Telugu, Assamese, Bengali and Malayalam",
+        "Kannada, Hindi, Telugu, Malayalam, Bengali,  English and Assamese (in table, missing in text)"
+      ],
+      "score": 0.9333
+    },
+    {
+      "id": "6424e442b34a576f904d9649d63acf1e4fdefdfc",
+      "question": "What datasets do they evaluate on?",
+      "gold_answer": " Wall Street Journal (WSJ) portion of the Penn Treebank",
+      "prediction": "The Penn Treebank, specifically the Wall Street Journal (WSJ) portion.",
+      "input_tokens": 5865,
+      "output_tokens": 16,
+      "cost": 0.0008255800000000001,
+      "all_gold_answers": [
+        " Wall Street Journal (WSJ) portion of the Penn Treebank",
+        "Unanswerable"
+      ],
+      "score": 0.875
+    },
+    {
+      "id": "5eabfc6cc8aa8a99e6e42514ef9584569cb75dec",
+      "question": "Do they evaluate only on English datasets?",
+      "gold_answer": "Yes",
+      "prediction": "Yes",
+      "input_tokens": 5866,
+      "output_tokens": 1,
+      "cost": 0.00082152,
+      "all_gold_answers": [
+        "Yes",
+        "Unanswerable"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "887c6727e9f25ade61b4853a869fe712fe0b703d",
+      "question": "What is the invertibility condition?",
+      "gold_answer": "The neural projector must be invertible.",
+      "prediction": "The invertibility condition requires that the neural projector function \\( f \\) is invertible, meaning \\( f^{-1} \\) exists.",
+      "input_tokens": 5865,
+      "output_tokens": 26,
+      "cost": 0.0008283800000000002,
+      "all_gold_answers": [
+        "The neural projector must be invertible.",
+        "we constrain our neural projector with two requirements: (1) INLINEFORM0 and (2) INLINEFORM1 exists"
+      ],
+      "score": 0.3333
+    },
+    {
+      "id": "6236762b5631d9e395f81e1ebccc4bf3ab9b24ac",
+      "question": "Do they show on which examples how conflict works better than attention?",
+      "gold_answer": "Yes",
+      "prediction": "Yes. They provide two examples in the \"Qualitative Comparison\" section where the combined attention+conflict model correctly predicts non-duplicate (0) while the attention-only model incorrectly predicts duplicate (1). The examples are:\n\n1. Sequence 1: What are the best ways to learn French ?  \n   Sequence 2: How do I learn french genders ?\n\n2. Sequence 1: How do I prevent breast cancer ?  \n   Sequence 2: Is breast cancer preventable ?",
+      "input_tokens": 3303,
+      "output_tokens": 97,
+      "cost": 0.0004895800000000001,
+      "all_gold_answers": [
+        "Yes",
+        "Yes"
+      ],
+      "score": 0.0333
+    },
+    {
+      "id": "31d695ba855d821d3e5cdb7bea638c7dbb7c87c7",
+      "question": "Which neural architecture do they use as a base for their attention conflict mechanisms?",
+      "gold_answer": "GRU-based encoder, interaction block, and classifier consisting of stacked fully-connected layers.",
+      "prediction": "The base neural architecture is a model with three main parts: encoder, interaction, and classifier, where the encoder uses two stacked GRU layers.",
+      "input_tokens": 3305,
+      "output_tokens": 29,
+      "cost": 0.0004708200000000001,
+      "all_gold_answers": [
+        "GRU-based encoder, interaction block, and classifier consisting of stacked fully-connected layers.",
+        "two stacked GRU layers, attention for one model while for the another one it consists of attention and conflict combined, fully-connected layers"
+      ],
+      "score": 0.3871
+    },
+    {
+      "id": "b14217978ad9c3c9b6b1ce393b1b5c6e7f49ecab",
+      "question": "On which tasks do they test their conflict method?",
+      "gold_answer": "Task 1: Quora Duplicate Question Pair Detection, Task 2: Ranking questions",
+      "prediction": "They test their conflict method on two tasks: \"Quora Duplicate Question Pair Detection\" and \"Ranking questions in Bing's People Also Ask.\"",
+      "input_tokens": 3300,
+      "output_tokens": 30,
+      "cost": 0.00047040000000000005,
+      "all_gold_answers": [
+        "Task 1: Quora Duplicate Question Pair Detection, Task 2: Ranking questions",
+        "Quora Duplicate Question Pair Detection, Ranking questions in Bing's People Also Ask"
+      ],
+      "score": 0.7273
+    },
+    {
+      "id": "a99fdd34422f4231442c220c97eafc26c76508dd",
+      "question": "Do they use graphical models?",
+      "gold_answer": "No",
+      "prediction": "No",
+      "input_tokens": 4376,
+      "output_tokens": 1,
+      "cost": 0.00061292,
+      "all_gold_answers": [
+        "No",
+        "No"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "2c78993524ca62bf1f525b60f2220a374d0e3535",
+      "question": "What are the sources of the datasets?",
+      "gold_answer": "rupnik2016news",
+      "prediction": "The datasets are from Deutsche Welle's news website (http://www.dw.com/) and a dataset constructed for binary classification of joining cluster pairs adapted from Rupnik et al. (2016).",
+      "input_tokens": 4378,
+      "output_tokens": 41,
+      "cost": 0.0006244000000000001,
+      "all_gold_answers": [
+        "rupnik2016news",
+        "rupnik2016news, Deutsche Welle's news website"
+      ],
+      "score": 0.2759
+    },
+    {
+      "id": "d604f5fb114169f75f9a38fab18c1e866c5ac28b",
+      "question": "What metric is used for evaluation?",
+      "gold_answer": "F1, precision, recall, accuracy",
+      "prediction": "F1 score",
+      "input_tokens": 4377,
+      "output_tokens": 3,
+      "cost": 0.00061362,
+      "all_gold_answers": [
+        "F1, precision, recall, accuracy",
+        "Precision, recall, F1, accuracy"
+      ],
+      "score": 0.3333
+    },
+    {
+      "id": "1d3e914d0890fc09311a70de0b20974bf7f0c9fe",
+      "question": "Which eight NER tasks did they evaluate on?",
+      "gold_answer": "BC5CDR-disease, NCBI-disease, BC5CDR-chem, BC4CHEMD, BC2GM, JNLPBA, LINNAEUS, Species-800",
+      "prediction": "The eight NER tasks are the publicly available NER tasks used in the BioBERT paper. The paper does not list the specific names of all eight datasets, but they are the same tasks used in BIBREF2.",
+      "input_tokens": 4965,
+      "output_tokens": 45,
+      "cost": 0.0007077,
+      "all_gold_answers": [
+        "BC5CDR-disease, NCBI-disease, BC5CDR-chem, BC4CHEMD, BC2GM, JNLPBA, LINNAEUS, Species-800",
+        "BC5CDR-disease, NCBI-disease, BC5CDR-chem, BC4CHEMD, BC2GM, JNLPBA, LINNAEUS, Species-800"
+      ],
+      "score": 0.0
+    },
+    {
+      "id": "16535db1d73a9373ffe9d6eedaa2369cefd91ac4",
+      "question": "What in-domain text did they use?",
+      "gold_answer": "PubMed+PMC",
+      "prediction": "The in-domain text used for domain adaptation was PubMed+PMC and/or CORD-19 (Covid-19 Open Research Dataset).",
+      "input_tokens": 4963,
+      "output_tokens": 27,
+      "cost": 0.0007023800000000001,
+      "all_gold_answers": [
+        "PubMed+PMC",
+        "PubMed+PMC (the data used for BioBERTv1.0) and/or CORD-19 (Covid-19 Open Research Dataset)"
+      ],
+      "score": 0.72
+    },
+    {
+      "id": "de0b650022ad8693465242ded169313419eed7d9",
+      "question": "Does their framework automatically optimize for hyperparameters?",
+      "gold_answer": "Unanswerable",
+      "prediction": "No",
+      "input_tokens": 5842,
+      "output_tokens": 1,
+      "cost": 0.0008181600000000001,
+      "all_gold_answers": [
+        "Unanswerable",
+        "Unanswerable"
+      ],
+      "score": 0.0
+    },
+    {
+      "id": "2b3cac7af10d358d4081083962d03ea2798cf622",
+      "question": "Does their framework always generate purely attention-based models?",
+      "gold_answer": "Yes",
+      "prediction": "Yes",
+      "input_tokens": 5843,
+      "output_tokens": 1,
+      "cost": 0.0008183000000000001,
+      "all_gold_answers": [
+        "Yes",
+        "Unanswerable"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "897ba53ef44f658c128125edd26abf605060fb13",
+      "question": "Do they test their framework performance on commonly used language pairs, such as English-to-German?",
+      "gold_answer": "Yes",
+      "prediction": "Yes",
+      "input_tokens": 5851,
+      "output_tokens": 1,
+      "cost": 0.0008194200000000001,
+      "all_gold_answers": [
+        "Yes",
+        "Yes"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "41ac23e32bf208b69414f4b687c4f324c6132464",
+      "question": "Which languages do they test on for the under-resourced scenario?",
+      "gold_answer": "English, German",
+      "prediction": "English and German",
+      "input_tokens": 5846,
+      "output_tokens": 3,
+      "cost": 0.00081928,
+      "all_gold_answers": [
+        "English, German",
+        "small portion of the large parallel corpus for English-German is used as a simulation"
+      ],
+      "score": 0.8
+    },
+    {
+      "id": "e97186c51d4af490dba6faaf833d269c8256426c",
+      "question": "Are the automatically constructed datasets subject to quality control?",
+      "gold_answer": "No",
+      "prediction": "Yes",
+      "input_tokens": 8953,
+      "output_tokens": 1,
+      "cost": 0.0012537000000000002,
+      "all_gold_answers": [
+        "No",
+        "No"
+      ],
+      "score": 0.0
+    },
+    {
+      "id": "5bb3c27606c59d73fd6944ba7382096de4fa58d8",
+      "question": "Do they focus on Reading Comprehension or multiple choice question answering?",
+      "gold_answer": "MULTIPLE CHOICE QUESTION ANSWERING",
+      "prediction": "multiple choice question answering",
+      "input_tokens": 8955,
+      "output_tokens": 4,
+      "cost": 0.00125482,
+      "all_gold_answers": [
+        "MULTIPLE CHOICE QUESTION ANSWERING",
+        "multiple-choice"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "8de9f14c7c4f37ab103bc8a639d6d80ade1bc27b",
+      "question": "After how many hops does accuracy decrease?",
+      "gold_answer": "1-hop links to 2-hops",
+      "prediction": "Accuracy decreases after 1 hop. The paper states that performance degrades for hypernymy and hyponymy as the number of hops increases, specifically noting a drop from 1 to 4 hops.",
+      "input_tokens": 8951,
+      "output_tokens": 42,
+      "cost": 0.0012649000000000002,
+      "all_gold_answers": [
+        "1-hop links to 2-hops",
+        "one additional hop"
+      ],
+      "score": 0.0667
+    },
+    {
+      "id": "85590bb26fed01a802241bc537d85ba5ef1c6dc2",
+      "question": "How do they control for annotation artificats?",
+      "gold_answer": " we use several of the MCQA baseline models first introduced in BIBREF0",
+      "prediction": "They use several partial-input baseline models (Choice-Only, Choice-to-Choice) and other QA baselines (Question-to-choice models like ESIM and VecSimilarity) trained directly on the probes to check for systematic biases or annotation artifacts.",
+      "input_tokens": 8952,
+      "output_tokens": 49,
+      "cost": 0.0012670000000000001,
+      "all_gold_answers": [
+        " we use several of the MCQA baseline models first introduced in BIBREF0",
+        "Choice-Only model, which is a variant of the well-known hypothesis-only baseline, Choice-to-choice model, tries to single out a given answer choice relative to other choices, Question-to-choice model, in contrast, uses the contextual representations for each question and individual choice and an attention model Att model to get a score"
+      ],
+      "score": 0.2466
+    },
+    {
+      "id": "75ff6e425ce304a35f18c0230c0d13d3913a31a9",
+      "question": "Is WordNet useful for taxonomic reasoning for this task?",
+      "gold_answer": "Unanswerable",
+      "prediction": "Yes",
+      "input_tokens": 8954,
+      "output_tokens": 1,
+      "cost": 0.0012538400000000002,
+      "all_gold_answers": [
+        "Unanswerable",
+        "Yes"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "5cb610d3d5d7d447b4cd5736d6a7d8262140af58",
+      "question": "How do they perform multilingual training?",
+      "gold_answer": "Multilingual training is performed by randomly alternating between languages for every new minibatch",
+      "prediction": "Multilingual training is performed by randomly alternating between languages for every new minibatch, with the parameters of the entire MSD (auxiliary-task) decoder shared across languages, using random groupings of two to three languages.",
+      "input_tokens": 3060,
+      "output_tokens": 44,
+      "cost": 0.00044072,
+      "all_gold_answers": [
+        "Multilingual training is performed by randomly alternating between languages for every new minibatch",
+        "by randomly alternating between languages for every new minibatch"
+      ],
+      "score": 0.5909
+    },
+    {
+      "id": "c32adef59efcb9d1a5b10e1d7c999a825c9e6d9a",
+      "question": "What languages are evaluated?",
+      "gold_answer": "German, English, Spanish, Finnish, French, Russian,  Swedish.",
+      "prediction": "de, en, es, fr, fi, ru, sv",
+      "input_tokens": 3058,
+      "output_tokens": 13,
+      "cost": 0.00043176000000000005,
+      "all_gold_answers": [
+        "German, English, Spanish, Finnish, French, Russian,  Swedish.",
+        "Unanswerable"
+      ],
+      "score": 0.0
+    },
+    {
+      "id": "b9d168da5321a7d7b812c52bb102a05210fe45bd",
+      "question": "Does the model have attention?",
+      "gold_answer": "Yes",
+      "prediction": "Yes",
+      "input_tokens": 3059,
+      "output_tokens": 1,
+      "cost": 0.0004285400000000001,
+      "all_gold_answers": [
+        "Yes",
+        "Yes"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "0c234db3b380c27c4c70579a5d6948e1e3b24ff1",
+      "question": "What architecture does the decoder have?",
+      "gold_answer": "LSTM",
+      "prediction": "The decoder is an LSTM decoder that generates the characters in the output word form using encoder states and an attention mechanism.",
+      "input_tokens": 3060,
+      "output_tokens": 24,
+      "cost": 0.00043512,
+      "all_gold_answers": [
+        "LSTM",
+        "LSTM"
+      ],
+      "score": 0.1111
+    },
+    {
+      "id": "fa527becb8e2551f4fd2ae840dbd4a68971349e0",
+      "question": "What architecture does the encoder have?",
+      "gold_answer": "LSTM",
+      "prediction": "The encoder is an LSTM encoder that encodes the entire context using a forward LSTM for past context and a backwards LSTM for future context.",
+      "input_tokens": 3060,
+      "output_tokens": 29,
+      "cost": 0.00043652000000000003,
+      "all_gold_answers": [
+        "LSTM",
+        "LSTM"
+      ],
+      "score": 0.0952
+    },
+    {
+      "id": "32a3c248b928d4066ce00bbb0053534ee62596e7",
+      "question": "What is MSD prediction?",
+      "gold_answer": "The task of predicting MSD tags: V, PST, V.PCTP, PASS.",
+      "prediction": "MSD prediction is the auxiliary objective of predicting the morphosyntactic description (MSD) tag of the target form.",
+      "input_tokens": 3059,
+      "output_tokens": 25,
+      "cost": 0.0004352600000000001,
+      "all_gold_answers": [
+        "The task of predicting MSD tags: V, PST, V.PCTP, PASS.",
+        "morphosyntactic descriptions (MSD)"
+      ],
+      "score": 0.2609
+    },
+    {
+      "id": "c9b8d3858c112859eabee54248b874331c48f71b",
+      "question": "What type of inflections are considered?",
+      "gold_answer": "Unanswerable",
+      "prediction": "morphological reinflection",
+      "input_tokens": 3061,
+      "output_tokens": 6,
+      "cost": 0.00043022000000000004,
+      "all_gold_answers": [
+        "Unanswerable",
+        "Unanswerable"
+      ],
+      "score": 0.0
+    },
+    {
+      "id": "45e9533586199bde19313cd43b3d0ecadcaf7a33",
+      "question": "Do they use attention?",
+      "gold_answer": "Yes",
+      "prediction": "Yes",
+      "input_tokens": 2551,
+      "output_tokens": 1,
+      "cost": 0.00035742000000000006,
+      "all_gold_answers": [
+        "Yes",
+        "Yes"
+      ],
+      "score": 1.0
+    },
+    {
+      "id": "d3dbb5c22ef204d85707d2d24284cc77fa816b6c",
+      "question": "What other models do they compare to?",
+      "gold_answer": "SAN Baseline, BNA, DocQA, R.M-Reader, R.M-Reader+Verifier and DocQA+ELMo",
+      "prediction": "The paper compares their model to \"many existing MRC systems\" and specifically mentions the \"Stochastic Answer Network (SAN)\" as a baseline. It also compares to \"R.M.-Reader + Verifier\" and \"DocQA\" in the results.",
+      "input_tokens": 2554,
+      "output_tokens": 51,
+      "cost": 0.00037184,
+      "all_gold_answers": [
+        "SAN Baseline, BNA, DocQA, R.M-Reader, R.M-Reader+Verifier and DocQA+ELMo",
+        "BNA, DocQA, R.M-Reader, R.M-Reader + Verifier, DocQA + ELMo, R.M-Reader+Verifier+ELMo"
+      ],
+      "score": 0.2778
+    },
+    {
+      "id": "a5e49cdb91d9fd0ca625cc1ede236d3d4672403c",
+      "question": "What is the architecture of the span detector?",
+      "gold_answer": "adopt a multi-turn answer module for the span detector BIBREF1",
+      "prediction": "The span detector adopts a multi-turn answer module. Formally, at time step \\(t\\) in the range of \\(T\\), the state is defined by \\(s_t\\). The initial state \\(s_0\\) is the summary of the memory \\(M\\). A bilinear function is used to find the begin and end point of answer spans at each reasoning step \\(t\\). The final prediction is the average of each time step.",
+      "input_tokens": 2555,
+      "output_tokens": 86,
+      "cost": 0.00038178,
+      "all_gold_answers": [
+        "adopt a multi-turn answer module for the span detector BIBREF1",
+        "Unanswerable"
+      ],
+      "score": 0.1613
+    },
+    {
+      "id": "aefa333b2cf0a4000cd40566149816f5b36135e7",
+      "question": "What evaluation metric do they use?",
+      "gold_answer": "Accuracy",
+      "prediction": "The ratio of correct `translations' (matches).",
+      "input_tokens": 3398,
+      "output_tokens": 11,
+      "cost": 0.00047880000000000004,
+      "all_gold_answers": [
+        "Accuracy",
+        "ratio of correct `translations'"
+      ],
+      "score": 0.8889
+    },
+    {
+      "id": "c5abe97625b9e1c8de8208e15d59c704a597b88c",
+      "question": "What are the results from these proposed strategies?",
+      "gold_answer": "Reward of 11.8 for the A2C-chained model, 41.8 for the KG-A2C-chained model, 40 for A2C-Explore and 44 for KG-A2C-Explore.",
+      "prediction": "Both KG-A2C-chained and KG-A2C-Explore far outperform the baseline A2C and KG-A2C, and both pass the bottleneck of a score of 40. KG-A2C-chained is significantly more sample efficient and converges faster. A2C-Explore converges more quickly but fails to pass the bottleneck.",
+      "input_tokens": 3198,
+      "output_tokens": 69,
+      "cost": 0.00046704000000000005,
+      "all_gold_answers": [
+        "Reward of 11.8 for the A2C-chained model, 41.8 for the KG-A2C-chained model, 40 for A2C-Explore and 44 for KG-A2C-Explore.",
+        "KG-A2C-chained and KG-A2C-Explore both pass the bottleneck of a score of 40"
+      ],
+      "score": 0.4348
+    },
+    {
+      "id": "eb2d5edcdfe18bd708348283f92a32294bb193a5",
+      "question": "What are the baselines?",
+      "gold_answer": "a score of 40",
+      "prediction": "The baselines are KG-A2C, A2C, A2C-chained, and A2C-Explore.",
+      "input_tokens": 3195,
+      "output_tokens": 26,
+      "cost": 0.00045458000000000006,
+      "all_gold_answers": [
+        "a score of 40",
+        "KG-A2C, A2C, A2C-chained, A2C-Explore"
+      ],
+      "score": 0.7273
+    },
+    {
+      "id": "88ab7811662157680144ed3fdd00939e36552672",
+      "question": "What are the two new strategies?",
+      "gold_answer": "a method that detects bottlenecks in text-games using the overall reward gained and the knowledge graph state, to leverage knowledge graphs to improve existing exploration algorithms for dealing with combinatorial action-space",
+      "prediction": "The two new strategies are KG-A2C-chained and KG-A2C-Explore.",
+      "input_tokens": 3196,
+      "output_tokens": 19,
+      "cost": 0.0004527600000000001,
+      "all_gold_answers": [
+        "a method that detects bottlenecks in text-games using the overall reward gained and the knowledge graph state, to leverage knowledge graphs to improve existing exploration algorithms for dealing with combinatorial action-space",
+        "KG-A2C-chained, KG-A2C-Explore"
+      ],
+      "score": 0.4444
+    },
+    {
+      "id": "cb196725edc9cdb2c54b72364f3bbf7c76471490",
+      "question": "Do they report results only on English data?",
+      "gold_answer": "Unanswerable",
+      "prediction": "Yes",
+      "input_tokens": 9242,
+      "output_tokens": 1,
+      "cost": 0.0012941600000000001,
+      "all_gold_answers": [
+        "Unanswerable",
+        "Unanswerable"
+      ],
+      "score": 0.0
+    }
+  ]
+}

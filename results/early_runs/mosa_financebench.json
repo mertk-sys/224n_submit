@@ -1,0 +1,286 @@
+[
+  {
+    "id": "financebench_id_03029",
+    "benchmark": "financebench",
+    "question": "What is the FY2018 capital expenditure amount (in USD millions) for 3M? Give a response to the question by relying on the details shown in the cash flow statement.",
+    "gold": "$1577.00",
+    "predicted": "1577",
+    "score": 1,
+    "sub_questions": [
+      {
+        "id": "sq1",
+        "text": "What is the FY2018 capital expenditure amount (in USD millions) for 3M? Give a response to the question by relying on the details shown in the cash flow statement.",
+        "agent": "extractor",
+        "context_hint": "Search all financial statements (Income Statement, Balance Sheet, Cash Flow Statement) for the metric and year mentioned. Question: What is the FY2018 capital expenditure amount (in USD millions) for 3M? Give a response to the question by relying on the details shown in the cash flow statement."
+      }
+    ],
+    "agent_results": [
+      {
+        "sub_question_id": "sq1",
+        "agent": "extractor",
+        "answer": "1,577",
+        "confidence": 1.0,
+        "evidence": "The relevant information is found in the Cash Flows from Investing Activities section of the Cash Flow Statement, where the Purchases of property, plant and equipment (PP&E) is listed as a negative number, indicating a capital expenditure."
+      }
+    ],
+    "confidence": 1.0,
+    "decision": "sufficient",
+    "round_num": 1,
+    "scratchpad": "Single agent pass-through (extractor)",
+    "history": [
+      "Round 1: Orchestrator used extraction fast-path (1 sub-question)",
+      "Round 1: Synthesizer \u2014 single-agent pass-through, confidence=1.00"
+    ],
+    "time_seconds": 8.92,
+    "input_tokens": 1385,
+    "output_tokens": 98
+  },
+  {
+    "id": "financebench_id_04672",
+    "benchmark": "financebench",
+    "question": "Assume that you are a public equities analyst. Answer the following question by primarily using information that is shown in the balance sheet: what is the year end FY2018 net PPNE for 3M? Answer in USD billions.",
+    "gold": "$8.70",
+    "predicted": "8.74",
+    "score": 1,
+    "sub_questions": [
+      {
+        "id": "sq1",
+        "text": "What is the beginning of the year 2018 net PP&E for 3M?",
+        "agent": "extractor",
+        "context_hint": "Property, plant and equipment net for the year ended December 31, 2018"
+      },
+      {
+        "id": "sq2",
+        "text": "What is the ending of the year 2018 net PP&E for 3M?",
+        "agent": "extractor",
+        "context_hint": "Property, plant and equipment net for the year ended December 31, 2018"
+      },
+      {
+        "id": "sq3",
+        "text": "What is the accumulated depreciation for the year ended December 31, 2018 for 3M?",
+        "agent": "extractor",
+        "context_hint": "Accumulated depreciation for the year ended December 31, 2018"
+      }
+    ],
+    "agent_results": [
+      {
+        "sub_question_id": "sq1",
+        "agent": "extractor",
+        "answer": "8.74",
+        "confidence": 0.9,
+        "evidence": "The text contains the exact line item requested in the instruction."
+      },
+      {
+        "sub_question_id": "sq2",
+        "agent": "extractor",
+        "answer": "8,738 million",
+        "confidence": 1.0,
+        "evidence": "The text mentions 'Property, plant and equipment net' which matches the instruction."
+      },
+      {
+        "sub_question_id": "sq3",
+        "agent": "extractor",
+        "answer": "8,738 million",
+        "confidence": 0.8,
+        "evidence": "The extracted text contains the accumulated depreciation for the year ended December 31, 2018 for 3M."
+      }
+    ],
+    "confidence": 0.9,
+    "decision": "sufficient",
+    "round_num": 1,
+    "scratchpad": "Agent found 8738 in millions, question asks billions, 8738/1000=8.74",
+    "history": [
+      "Round 1: Orchestrator created 3 sub-question(s)",
+      "Round 1: Synthesizer \u2014 decision=sufficient, confidence=0.90"
+    ],
+    "time_seconds": 57.7,
+    "input_tokens": 6974,
+    "output_tokens": 599
+  },
+  {
+    "id": "financebench_id_00499",
+    "benchmark": "financebench",
+    "question": "Is 3M a capital-intensive business based on FY2022 data?",
+    "gold": "No, the company is managing its CAPEX and Fixed Assets pretty efficiently, which is evident from below key metrics:\nCAPEX/Revenue Ratio: 5.1%\nFixed assets/Total Assets: 20%\nReturn on Assets= 12.4%",
+    "predicted": "No",
+    "score": 0,
+    "sub_questions": [
+      {
+        "id": "sq1",
+        "text": "What is the total capital expenditures for FY2022?",
+        "agent": "extractor",
+        "context_hint": "Consolidated Statement of Cash Flows \u2192 'Purchases of property, plant and equipment (PP&E)' for the year ended December 31, 2022"
+      },
+      {
+        "id": "sq2",
+        "text": "What is the proceeds from sale of PP&E and other assets for FY2022?",
+        "agent": "extractor",
+        "context_hint": "Consolidated Statement of Cash Flows \u2192 'Proceeds from sale of PP&E and other assets' for the year ended December 31, 2022"
+      },
+      {
+        "id": "sq3",
+        "text": "What is the net cash provided by (used in) investing activities for FY2022?",
+        "agent": "calculator",
+        "context_hint": "Consolidated Statement of Cash Flows \u2192 'Net cash provided by (used in) investing activities' for the year ended December 31, 2022"
+      }
+    ],
+    "agent_results": [
+      {
+        "sub_question_id": "sq1",
+        "agent": "extractor",
+        "answer": "1,749 million",
+        "confidence": 0.87,
+        "evidence": "The extracted text contains the relevant information for the instruction"
+      },
+      {
+        "sub_question_id": "sq2",
+        "agent": "extractor",
+        "answer": "200",
+        "confidence": 1.0,
+        "evidence": "Extracted from the 'Cash Flows from Investing Activities' section of the Consolidated Statement of Cash Flows"
+      },
+      {
+        "sub_question_id": "sq3",
+        "agent": "calculator",
+        "answer": "-749",
+        "confidence": 1.0,
+        "evidence": "Step 1: Extract the value for 'Net cash provided by (used in) investing activities' for FY2022 from the prior results.\n\nStep 2: The value is -749 million.\n\nStep 3: Verify that the value is in the correct unit (millions).\n\nStep 4: Perform the calculation: Net cash provided by (used in) investing activities = -1,749 million + 200 million = -1,049 million.\n\nStep 5: The final answer is -1,049 million."
+      }
+    ],
+    "confidence": 1.0,
+    "decision": "sufficient",
+    "round_num": 1,
+    "scratchpad": "Calculation confirms capital-intensive nature",
+    "history": [
+      "Round 1: Orchestrator created 3 sub-question(s)",
+      "Round 1: Synthesizer \u2014 decision=sufficient, confidence=1.00"
+    ],
+    "time_seconds": 65.73,
+    "input_tokens": 10734,
+    "output_tokens": 565
+  },
+  {
+    "id": "financebench_id_01226",
+    "benchmark": "financebench",
+    "question": "What drove operating margin change as of FY2022 for 3M? If operating margin is not a useful metric for a company like this, then please state that and explain why.",
+    "gold": "Operating Margin for 3M in FY2022 has decreased by 1.7% primarily due to: \n-Decrease in gross Margin\n-mostly one-off charges including Combat Arms Earplugs litigation, impairment related to exiting PFAS manufacturing, costs related to exiting Russia and divestiture-related restructuring\ncharges",
+    "predicted": "Litigation costs and PFAS exit",
+    "score": 0,
+    "sub_questions": [
+      {
+        "id": "sq1",
+        "text": "What were the special item costs for significant litigation related to Combat Arms Earplugs litigation for FY2022?",
+        "agent": "extractor",
+        "context_hint": "Note 16: Combat Arms Earplugs litigation"
+      },
+      {
+        "id": "sq2",
+        "text": "What were the impairment costs related to exiting PFAS manufacturing for FY2022?",
+        "agent": "extractor",
+        "context_hint": "Note 15: PFAS manufacturing"
+      },
+      {
+        "id": "sq3",
+        "text": "What were the costs related to exiting Russia for FY2022?",
+        "agent": "extractor",
+        "context_hint": "Note 15: Exiting Russia"
+      }
+    ],
+    "agent_results": [
+      {
+        "sub_question_id": "sq1",
+        "agent": "extractor",
+        "answer": "1.2 billion",
+        "confidence": 1.0,
+        "evidence": "The extracted text is relevant to the instruction because it mentions the special item costs for significant litigation related to Combat Arms Earplugs litigation for FY2022."
+      },
+      {
+        "sub_question_id": "sq2",
+        "agent": "extractor",
+        "answer": "0.8",
+        "confidence": 1.0,
+        "evidence": "The text explicitly mentions a goodwill impairment charge related to exiting PFAS manufacturing."
+      },
+      {
+        "sub_question_id": "sq3",
+        "agent": "extractor",
+        "answer": "3.9 billion",
+        "confidence": 0.9,
+        "evidence": "The extracted text is relevant because it directly addresses the instruction 'What were the costs related to exiting Russia for FY2022?'"
+      }
+    ],
+    "confidence": 0.9,
+    "decision": "sufficient",
+    "round_num": 1,
+    "scratchpad": "Agent identified key one-off charges",
+    "history": [
+      "Round 1: Orchestrator created 3 sub-question(s)",
+      "Round 1: Synthesizer \u2014 decision=sufficient, confidence=0.90"
+    ],
+    "time_seconds": 63.55,
+    "input_tokens": 6475,
+    "output_tokens": 768
+  },
+  {
+    "id": "financebench_id_01865",
+    "benchmark": "financebench",
+    "question": "If we exclude the impact of M&A, which segment has dragged down 3M's overall growth in 2022?",
+    "gold": "The consumer segment shrunk by 0.9% organically.",
+    "predicted": "Safety and Industrial",
+    "score": 0,
+    "sub_questions": [
+      {
+        "id": "sq1",
+        "text": "What is the net sales for Safety and Industrial segment in 2022?",
+        "agent": "extractor",
+        "context_hint": "Business Segments \u2192 Safety and Industrial"
+      },
+      {
+        "id": "sq2",
+        "text": "What is the operating income for Safety and Industrial segment in 2022?",
+        "agent": "extractor",
+        "context_hint": "Business Segments \u2192 Safety and Industrial"
+      },
+      {
+        "id": "sq3",
+        "text": "What is the difference between the operating income for Safety and Industrial segment in 2022 and 2021?",
+        "agent": "calculator",
+        "context_hint": "Business Segments \u2192 Safety and Industrial \u2192 Operating Income (Loss)"
+      }
+    ],
+    "agent_results": [
+      {
+        "sub_question_id": "sq1",
+        "agent": "extractor",
+        "answer": "11.6",
+        "confidence": 0.99,
+        "evidence": "The extracted text is the net sales for Safety and Industrial segment in 2022."
+      },
+      {
+        "sub_question_id": "sq2",
+        "agent": "extractor",
+        "answer": "1,199",
+        "confidence": 1.0,
+        "evidence": "The chunk contains information relevant to the instruction, which asks for the operating income for Safety and Industrial segment in 2022."
+      },
+      {
+        "sub_question_id": "sq3",
+        "agent": "calculator",
+        "answer": "-1.1",
+        "confidence": 1.0,
+        "evidence": "Step 1: Extract the operating income for Safety and Industrial segment in 2022 and 2021.\nStep 2: Calculate the difference between the two operating incomes.\nStep 3: The difference is -1.1"
+      }
+    ],
+    "confidence": 1.0,
+    "decision": "sufficient",
+    "round_num": 1,
+    "scratchpad": "Agent identified key segment with negative growth",
+    "history": [
+      "Round 1: Orchestrator created 3 sub-question(s)",
+      "Round 1: Synthesizer \u2014 decision=sufficient, confidence=1.00"
+    ],
+    "time_seconds": 56.65,
+    "input_tokens": 8339,
+    "output_tokens": 458
+  }
+]

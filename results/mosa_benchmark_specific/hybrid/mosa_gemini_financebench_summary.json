@@ -1,0 +1,20 @@
+{
+  "model": "meta-llama/Llama-3.2-3B-Instruct",
+  "system": "mosa",
+  "benchmark": "financebench",
+  "num_examples": 50,
+  "metric_name": "Accuracy",
+  "metric_value": 0.58,
+  "metric_value_percent": 58.0,
+  "avg_time_seconds": 70.0,
+  "total_time_seconds": 3500.15,
+  "avg_input_tokens": 18015,
+  "avg_output_tokens": 2408,
+  "total_cost_usd": 2.9654,
+  "cost_per_query_usd": 0.059308,
+  "n_samples": 3,
+  "total_samples_generated": 157,
+  "total_samples_abstained": 2,
+  "avg_samples_used_per_query": 3.1,
+  "avg_abstention_rate": 0.0107
+}

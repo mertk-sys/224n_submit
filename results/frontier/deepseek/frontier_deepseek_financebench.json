@@ -1,0 +1,511 @@
+{
+  "model": "deepseek-chat",
+  "benchmark": "financebench",
+  "timestamp": "2026-03-14T00:24:07.999973",
+  "num_questions": 50,
+  "total_input_tokens": 45867,
+  "total_output_tokens": 12557,
+  "total_cost_usd": 0.0099,
+  "predictions": [
+    {
+      "id": "financebench_id_03029",
+      "question": "What is the FY2018 capital expenditure amount (in USD millions) for 3M? Give a response to the question by relying on the details shown in the cash flow statement.",
+      "gold_answer": "$1577.00",
+      "prediction": "Based on the cash flow statement provided, the FY2018 capital expenditure amount for 3M is **$1,577 million**.\n\nThis figure is found in the \"Cash Flows from Investing Activities\" section under the line item \"Purchases of property, plant and equipment (PP&E)\" for the year 2018.",
+      "input_tokens": 873,
+      "output_tokens": 66,
+      "cost": 0.0001407,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_04672",
+      "question": "Assume that you are a public equities analyst. Answer the following question by primarily using information that is shown in the balance sheet: what is the year end FY2018 net PPNE for 3M? Answer in USD billions.",
+      "gold_answer": "$8.70",
+      "prediction": "Based on the balance sheet provided, the year-end FY2018 net Property, Plant, and Equipment (PP&E) for 3M is **$8.738 billion**.\n\n**Explanation:**\nThe balance sheet line item \"Property, plant and equipment net\" for December 31, 2018, is explicitly listed as **$8,738** (in millions of dollars).\n\nTherefore, in USD billions, the amount is **$8.738 billion**.\n\n**Calculation from the filing:**\n- Property, plant and equipment: $24,873 million\n- Less: Accumulated depreciation: ($16,135 million)\n- **Property, plant and equipment net: $8,738 million**",
+      "input_tokens": 725,
+      "output_tokens": 142,
+      "cost": 0.00014126,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_00499",
+      "question": "Is 3M a capital-intensive business based on FY2022 data?",
+      "gold_answer": "No, the company is managing its CAPEX and Fixed Assets pretty efficiently, which is evident from below key metrics:\nCAPEX/Revenue Ratio: 5.1%\nFixed assets/Total Assets: 20%\nReturn on Assets= 12.4%",
+      "prediction": "Based on the FY2022 data provided, **yes, 3M is a capital-intensive business**.\n\nHere\u2019s the reasoning using evidence from the financial statements:\n\n1. **Significant Investment in Property, Plant & Equipment (PP&E):**\n   - On the balance sheet, 3M reported **$25,998 million** in gross Property, Plant and Equipment.\n   - Even after accumulated depreciation, its net PP&E was **$9,178 million**.\n   - This represents a substantial long-term investment in physical assets necessary for its manufacturing operations.\n\n2. **High Depreciation Expense:**\n   - On the cash flow statement, Depreciation and Amortization expense for 2022 was **$1,831 million**.\n   - A high, recurring depreciation charge is a key indicator of a capital-intensive business, as it reflects the wearing out of expensive machinery and equipment.\n\n3. **Ongoing Capital Expenditures (CapEx):**\n   - In 2022, 3M spent **$1,749 million** on Purchases of Property, Plant and Equipment (as shown in the investing activities section).\n   - This significant annual capital expenditure is required to maintain and upgrade its production capacity, which is typical for capital-intensive industries.\n\n4. **Comparison to Profitability:**\n   - The $1,749 million in CapEx can be compared to its 2022 Net Income of **$5,777 million**.\n   - This means 3M\u2019s capital expenditures were approximately **30% of its net income**, a substantial reinvestment ratio that underscores the need to continually fund its asset base.\n\n**Conclusion:** The combination of a large, depreciating asset base (PP&E) and substantial ongoing capital expenditures confirms that 3M operates a capital-intensive business model, consistent with its identity as a global industrial manufacturer.",
+      "input_tokens": 1837,
+      "output_tokens": 376,
+      "cost": 0.00036246000000000005,
+      "score": 0
+    },
+    {
+      "id": "financebench_id_01226",
+      "question": "What drove operating margin change as of FY2022 for 3M? If operating margin is not a useful metric for a company like this, then please state that and explain why.",
+      "gold_answer": "Operating Margin for 3M in FY2022 has decreased by 1.7% primarily due to: \n-Decrease in gross Margin\n-mostly one-off charges including Combat Arms Earplugs litigation, impairment related to exiting PFAS manufacturing, costs related to exiting Russia and divestiture-related restructuring\ncharges",
+      "prediction": "Based on the filing, the **operating margin for 3M decreased by 1.7 percentage points in FY2022** (from 20.8% to 19.1%). This decline was driven by a combination of factors, with the primary drivers being:\n\n1.  **Increase in Cost of Sales (up 3.0 pp):** Driven by higher raw materials and logistics costs, manufacturing productivity headwinds, and **significant special item costs for PFAS-related matters** at the Belgium site.\n2.  **Increase in SG&A Expenses (up 6.1 pp):** Primarily due to **special item costs for significant litigation**, notably a $1.2 billion pre-tax charge for Combat Arms Earplugs litigation, along with costs for exiting PFAS manufacturing and Russia.\n3.  **Goodwill Impairment Expense (up 0.8 pp):** A direct charge related to the decision to exit PFAS manufacturing.\n\nThese increases were **partially offset by:**\n*   A decrease in R&D expenses (down 0.2 pp).\n*   A **large gain on business divestitures ($2.7 billion pre-tax)**, which improved the margin by 8.0 percentage points. Without this one-time gain, the operating margin decline would have been far more severe.\n\n**Conclusion on Operating Margin as a Metric:**\n**Operating margin is still a useful metric for a company like 3M, but with a critical caveat.** The FY2022 results were heavily distorted by large, non-recurring special items (litigation charges, impairment, and a divestiture gain). To understand the underlying business performance, an analyst must adjust for these items to calculate a **\"normalized\" or \"adjusted\" operating margin**.\n\nIn summary, the operating margin decline was **primarily driven by substantial litigation and PFAS-related costs**, partially masked by a one-time gain from a business divestiture. For a true picture of operational efficiency, the metric requires adjustment for these special items.",
+      "input_tokens": 748,
+      "output_tokens": 417,
+      "cost": 0.00022148000000000003,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_01865",
+      "question": "If we exclude the impact of M&A, which segment has dragged down 3M's overall growth in 2022?",
+      "gold_answer": "The consumer segment shrunk by 0.9% organically.",
+      "prediction": "Based on the data provided, if we exclude the impact of M&A (acquisitions and divestitures), the segment that dragged down 3M's overall organic growth in 2022 was **Consumer**.\n\nHere\u2019s the reasoning:\n\n*   The **Total Company** organic sales growth for 2022 was **+1.2%**.\n*   Three of the four business segments reported positive organic growth:\n    *   Safety and Industrial: **+1.0%**\n    *   Transportation and Electronics: **+1.2%**\n    *   Health Care: **+3.2%**\n*   The **Consumer** segment was the only one with negative organic growth, at **-0.9%**.\n\nSince the company's overall organic growth was positive (+1.2%), the negative performance of the Consumer segment acted as a drag, pulling the total growth rate below what it would have been if all segments had grown organically.\n\n**Answer: Consumer**",
+      "input_tokens": 954,
+      "output_tokens": 200,
+      "cost": 0.00018956000000000002,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_00807",
+      "question": "Does 3M have a reasonably healthy liquidity profile based on its quick ratio for Q2 of FY2023? If the quick ratio is not relevant to measure liquidity, please state that and explain why.",
+      "gold_answer": "No. The quick ratio for 3M was 0.96 by Jun'23 close, which needs a bit of an improvement to touch the 1x mark",
+      "prediction": "Based on the provided balance sheet for June 30, 2023 (Q2 FY2023), **3M does not have a reasonably healthy liquidity profile based on its quick ratio.**\n\nHere is the calculation and analysis:\n\n**1. Quick Ratio Calculation (June 30, 2023)**\nThe quick ratio (or acid-test ratio) measures a company's ability to meet its short-term obligations with its most liquid assets. The formula is:\n**Quick Ratio = (Cash & Equivalents + Marketable Securities + Accounts Receivable) / Current Liabilities**\n\nFrom the filing:\n*   Cash and cash equivalents: $4,258\n*   Marketable securities (current): $56\n*   Accounts receivable (net): $4,947\n*   **Total Quick Assets = $4,258 + $56 + $4,947 = $9,261**\n*   Total Current Liabilities: $10,936\n\n**Quick Ratio = $9,261 / $10,936 = 0.85**\n\n**2. Interpretation**\nA quick ratio of **0.85** indicates that for every dollar of current liabilities, 3M has only $0.85 in highly liquid assets available to cover it. A common rule of thumb for a \"healthy\" or comfortable quick ratio is **1.0 or higher**. A ratio below 1.0 suggests the company may have difficulty meeting its short-term obligations without selling inventory or securing additional financing.\n\n**3. Context and Important Considerations**\n*   **Significant Increase in Liabilities:** The primary reason for the low ratio is a sharp increase in \"Other liabilities\" (from $5,615 to $14,651), which flows into the \"Total liabilities\" and reflects the company's accrual for significant legal settlements (specifically, for PFAS and Combat Arms Earplugs litigation, as referenced in Note 14). This has substantially increased the current liability total.\n*   **The Quick Ratio is Relevant:** The quick ratio is a standard and relevant measure of short-term liquidity. It is particularly useful here because it excludes inventory, which for a manufacturing company like 3M may not be as quickly convertible to cash without a discount.\n*   **Other Liquidity Notes:** While the quick ratio is low, the company maintains a substantial cash balance ($4.26 billion) and has access to credit facilities. However, the metric clearly shows that the major accruals for litigation have strained its immediate liquidity position on paper.\n\n**Conclusion:**\nBased on the quick ratio of **0.85** for Q2 2023, 3M's liquidity profile appears strained and is not at a level typically considered healthy. This is directly attributable to the significant increase in current liabilities related to legal settlements.",
+      "input_tokens": 734,
+      "output_tokens": 562,
+      "cost": 0.00026012,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_00941",
+      "question": "Which debt securities are registered to trade on a national securities exchange under 3M's name as of Q2 of 2023?",
+      "gold_answer": "Following debt securities registered under 3M's name are listed to trade on the New York Stock Exchange:\n-1.500% Notes due 2026 (Trading Symbol: MMM26)\n-1.750% Notes due 2030 (Trading Symbol: MMM30)\n-1.500% Notes due 2031 (Trading Symbol: MMM31)",
+      "prediction": "Based on the provided filing, the following debt securities issued by 3M Company are registered to trade on a national securities exchange as of Q2 2023:\n\n*   1.500% Notes due 2026 (Trading Symbol: MMM26) on the New York Stock Exchange\n*   1.750% Notes due 2030 (Trading Symbol: MMM30) on the New York Stock Exchange\n*   1.500% Notes due 2031 (Trading Symbol: MMM31) on the New York Stock Exchange",
+      "input_tokens": 805,
+      "output_tokens": 113,
+      "cost": 0.00014434000000000002,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_01858",
+      "question": "Does 3M maintain a stable trend of dividend distribution?",
+      "gold_answer": "Yes, not only they distribute the dividends on a routine basis, 3M has also been increasing the per share dividend for consecutive 65 years",
+      "prediction": "Based on the provided filing, **yes**, 3M maintains a stable and increasing trend of dividend distribution.\n\nThe evidence is in the text:\n\n> \"In February 2023, 3Ms Board of Directors declared a first-quarter 2023 dividend of $1.50 per share, **an increase of 1 percent**. **This marked the 65th consecutive year of dividend increases for 3M.**\"\n\nThe key points are:\n1. The dividend was **increased** (from the previous level).\n2. This increase continued a streak of **65 consecutive years** of annual dividend increases.\n\nThis demonstrates a long-term, stable policy of not just maintaining but consistently raising its dividend payout to shareholders.",
+      "input_tokens": 1059,
+      "output_tokens": 144,
+      "cost": 0.00018858000000000004,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_02987",
+      "question": "What is the FY2019 fixed asset turnover ratio for Activision Blizzard? Fixed asset turnover ratio is defined as: FY2019 revenue / (average PP&E between FY2018 and FY2019). Round your answer to two decimal places. Base your judgments on the information provided primarily in the statement of income and the statement of financial position.",
+      "gold_answer": "24.26",
+      "prediction": "Let's go step-by-step.  \n\n**Step 1: Identify FY2019 revenue**  \nFrom the Consolidated Statements of Operations for 2019:  \nNet revenues = $6,489 million  \n\n**Step 2: Identify PP&E for 2018 and 2019**  \nFrom the Consolidated Balance Sheets:  \nProperty and equipment, net:  \n- Dec 31, 2019 = $253 million  \n- Dec 31, 2018 = $282 million  \n\n**Step 3: Calculate average PP&E**  \nAverage PP&E = (253 + 282) / 2 = 267.5  \n\n**Step 4: Calculate fixed asset turnover ratio**  \nFixed asset turnover = Revenue / Average PP&E  \n= 6,489 / 267.5 \u2248 24.262  \n\n**Step 5: Round to two decimal places**  \n\u2248 24.26  \n\n**Final answer:**  \n**24.26**",
+      "input_tokens": 1083,
+      "output_tokens": 195,
+      "cost": 0.00020622000000000001,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_07966",
+      "question": "What is the FY2017 - FY2019 3 year average of capex as a % of revenue for Activision Blizzard? Answer in units of percents and round to one decimal place. Calculate (or extract) the answer from the statement of income and the cash flow statement.",
+      "gold_answer": "1.9%",
+      "prediction": "Let's go step-by-step.\n\n---\n\n**1. Extract the relevant data**\n\nFrom the **Consolidated Statements of Operations**:\n\n- **2017 revenue:** $7,017 million  \n- **2018 revenue:** $7,500 million  \n- **2019 revenue:** $6,489 million  \n\nFrom the **Consolidated Statements of Cash Flows** (under Cash flows from investing activities):\n\n- **2017 capital expenditures:** $155 million  \n- **2018 capital expenditures:** $131 million  \n- **2019 capital expenditures:** $116 million  \n\n---\n\n**2. Calculate capex as a % of revenue for each year**\n\n- **2017:** \\( \\frac{155}{7017} \\times 100 \\approx 2.21\\% \\)  \n- **2018:** \\( \\frac{131}{7500} \\times 100 \\approx 1.75\\% \\)  \n- **2019:** \\( \\frac{116}{6489} \\times 100 \\approx 1.79\\% \\)  \n\n---\n\n**3. Calculate 3-year average capex %**\n\nSum of percentages:  \n\\( 2.21 + 1.75 + 1.79 = 5.75\\% \\)  \n\nAverage:  \n\\( \\frac{5.75}{3} \\approx 1.9167\\% \\)  \n\n---\n\n**4. Round to one decimal place**\n\n\\( 1.9\\% \\)  \n\n---\n\n**Final answer:**  \n**1.9%**",
+      "input_tokens": 1275,
+      "output_tokens": 307,
+      "cost": 0.00026446,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_04735",
+      "question": "You are an investment banker and your only resource(s) to answer the following question is (are): the statement of financial position and the cash flow statement. Here's the question: what is the FY2015 operating cash flow ratio for Adobe? Operating cash flow ratio is defined as: cash from operations / total current liabilities. Round your answer to two decimal places.",
+      "gold_answer": "0.66",
+      "prediction": "From the provided financial statements:  \n\n**Cash from operations (FY2015):** $1,469,502 thousand  \n**Total current liabilities (FY2015):** $2,213,556 thousand  \n\n**Operating cash flow ratio** = Cash from operations / Total current liabilities  \n= \\( \\frac{1,469,502}{2,213,556} \\)  \n\u2248 0.664  \n\n**Rounded to two decimal places:** **0.66**",
+      "input_tokens": 1919,
+      "output_tokens": 96,
+      "cost": 0.00029554,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_07507",
+      "question": "What is Adobe's year-over-year change in unadjusted operating income from FY2015 to FY2016 (in units of percents and round to one decimal place)? Give a solution to the question by using the income statement.",
+      "gold_answer": "65.4%",
+      "prediction": "Let's go step-by-step.\n\n**Step 1: Identify operating income for FY2015 and FY2016**  \nFrom the income statement:  \n\n- FY2015 (year ended November 27, 2015): **Operating income = $903,095** (in thousands)  \n- FY2016 (year ended December 2, 2016): **Operating income = $1,493,602** (in thousands)  \n\n**Step 2: Calculate the change in operating income**  \nChange = FY2016 \u2212 FY2015  \n= 1,493,602 \u2212 903,095  \n= 590,507 (in thousands)\n\n**Step 3: Calculate year-over-year percentage change**  \nPercentage change = (Change / FY2015) \u00d7 100  \n= (590,507 / 903,095) \u00d7 100  \n\nFirst, compute division:  \n590,507 \u00f7 903,095 \u2248 0.6538  \n\nMultiply by 100:  \n0.6538 \u00d7 100 \u2248 65.38%\n\n**Step 4: Round to one decimal place**  \n65.38% \u2192 **65.4%**\n\n**Final answer:**  \nAdobe's year-over-year change in unadjusted operating income from FY2015 to FY2016 is **65.4%**.",
+      "input_tokens": 675,
+      "output_tokens": 272,
+      "cost": 0.00017066000000000002,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_03856",
+      "question": "What is the FY2017 operating cash flow ratio for Adobe? Operating cash flow ratio is defined as: cash from operations / total current liabilities. Round your answer to two decimal places. Please utilize information provided primarily within the balance sheet and the cash flow statement.",
+      "gold_answer": "0.83",
+      "prediction": "Let's go step-by-step.  \n\n**Step 1: Identify cash from operations for FY2017**  \nFrom the cash flow statement, under \"Cash flows from operating activities,\" for the year ended December 1, 2017:  \nNet cash provided by operating activities = **$2,912,853** (in thousands).  \n\n**Step 2: Identify total current liabilities for FY2017**  \nFrom the balance sheet, as of December 1, 2017:  \nTotal current liabilities = **$3,527,457** (in thousands).  \n\n**Step 3: Calculate operating cash flow ratio**  \n\\[\n\\text{Operating cash flow ratio} = \\frac{\\text{Cash from operations}}{\\text{Total current liabilities}}\n\\]\n\\[\n= \\frac{2,912,853}{3,527,457}\n\\]\n\\[\n\\approx 0.82576\n\\]\n\n**Step 4: Round to two decimal places**  \n\\[\n0.83\n\\]\n\n**Final answer:**  \n\\[\n\\boxed{0.83}\n\\]",
+      "input_tokens": 1663,
+      "output_tokens": 223,
+      "cost": 0.00029526,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_00438",
+      "question": "Does Adobe have an improving operating margin profile as of FY2022? If operating margin is not a useful metric for a company like this, then state that and explain why.",
+      "gold_answer": "No the operating margins of Adobe have recently declined from 36.8% in FY 2021 to 34.6% in FY2022. A drop by 2.2% in a year.",
+      "prediction": "Based on the data provided, **yes, Adobe shows an improving operating margin profile as of FY2022.**\n\nHere is the calculation and analysis:\n\n**Operating Margin = Operating Income / Total Revenue**\n\n*   **FY 2020:** $4,237 / $12,868 = **32.9%**\n*   **FY 2021:** $5,802 / $15,785 = **36.8%**\n*   **FY 2022:** $6,098 / $17,606 = **34.6%**\n\n**Analysis:**\nWhile the operating margin improved significantly from FY2020 (32.9%) to FY2021 (36.8%), it declined in FY2022 to 34.6%. Therefore, the profile is not *consistently* improving year-over-year through FY2022.\n\nHowever, considering the longer-term trend from the base of FY2020, the FY2022 margin of **34.6% is still 170 basis points higher** than the FY2020 margin of 32.9%. The dip in FY2022 is likely due to increased operating expenses\u2014particularly Research & Development and Sales & Marketing\u2014growing at a faster rate (15.1%) than revenue (11.5%) that year. This could be a strategic investment for future growth rather than a sign of deteriorating efficiency.\n\n**Conclusion on Operating Margin as a Metric:**\n**Operating margin is a very useful and important metric for a company like Adobe.** It effectively captures the profitability of its core software business (subscription, product, and services) by excluding the effects of capital structure (interest expense) and tax jurisdictions. Given that Adobe's revenue is overwhelmingly from high-margin, recurring subscriptions, tracking operating margin is essential for assessing the scalability and operational efficiency of its business model.\n\n**Final Answer:** Adobe's operating margin improved from FY2020 to FY2021 but declined slightly in FY2022. The overall two-year trend from FY2020 to FY2022 still shows an improvement. Operating margin is a highly relevant and useful metric for analyzing Adobe's core business profitability.",
+      "input_tokens": 546,
+      "output_tokens": 430,
+      "cost": 0.00019684000000000002,
+      "score": 0
+    },
+    {
+      "id": "financebench_id_00591",
+      "question": "Does Adobe have an improving Free cashflow conversion as of FY2022?",
+      "gold_answer": "Yes, the FCF conversion (using net income as the denominator) for Adobe has improved by ~13% from 143% in 2021 to 156% in 2022",
+      "prediction": "Based on the cash flow statement provided, **Adobe's free cash flow conversion improved in FY2022 compared to FY2021.**\n\nHere\u2019s the analysis:\n\n**1. Calculate Free Cash Flow (FCF) for each year**  \nFCF = Net cash provided by operating activities - Purchases of property and equipment (CapEx)\n\n- **FY2022:** $7,838 million - $442 million = **$7,396 million**\n- **FY2021:** $7,230 million - $348 million = **$6,882 million**\n- **FY2020:** $5,727 million - $419 million = **$5,308 million**\n\n**2. Calculate Free Cash Flow Conversion**  \nFCF Conversion = Free Cash Flow / Net Income\n\n- **FY2022:** $7,396 / $4,756 = **155.5%**\n- **FY2021:** $6,882 / $4,822 = **142.7%**\n- **FY2020:** $5,308 / $5,260 = **100.9%**\n\n**3. Conclusion**  \nThe FCF conversion ratio increased from **142.7% in FY2021 to 155.5% in FY2022**, indicating an improvement. This means Adobe generated more free cash flow per dollar of net income in FY2022 compared to the prior year. The trend over the three years shows consistent improvement in conversion efficiency.",
+      "input_tokens": 786,
+      "output_tokens": 297,
+      "cost": 0.00019320000000000003,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_01319",
+      "question": "What is the quantity of restructuring costs directly outlined in AES Corporation's income statements for FY2022? If restructuring costs are not explicitly outlined then state 0.",
+      "gold_answer": "0",
+      "prediction": "0\n\n**Explanation:**  \nThe income statement provided for AES Corporation for FY2022 does not explicitly list a line item for \"restructuring costs\" or \"restructuring expenses.\" While there are items such as *Goodwill impairment expense*, *Asset impairment expense*, and *Loss on disposal and sale of business interests*, none are specifically labeled as restructuring costs. Therefore, the directly outlined restructuring costs for FY2022 are **0**.",
+      "input_tokens": 886,
+      "output_tokens": 87,
+      "cost": 0.00014840000000000003,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_00540",
+      "question": "Roughly how many times has AES Corporation sold its inventory in FY2022? Calculate inventory turnover ratio for the FY2022; if conventional inventory management is not meaningful for the company then state that and explain why.",
+      "gold_answer": "AES has converted inventory 9.5 times in FY 2022.",
+      "prediction": "Based on the provided financial statements, I can calculate the inventory turnover ratio for AES Corporation for FY2022.\n\n**Step 1: Gather the necessary figures**\n*   **Cost of Sales (2022):** $10,069 million (from the Consolidated Statement of Operations)\n*   **Inventory (2022):** $1,055 million (from the Consolidated Balance Sheet)\n*   **Inventory (2021):** $604 million (from the Consolidated Balance Sheet)\n\n**Step 2: Calculate Average Inventory**\nAverage Inventory = (Beginning Inventory + Ending Inventory) / 2\nAverage Inventory = ($604 million + $1,055 million) / 2 = $829.5 million\n\n**Step 3: Calculate Inventory Turnover Ratio**\nInventory Turnover = Cost of Sales / Average Inventory\nInventory Turnover = $10,069 million / $829.5 million \u2248 **12.1 times**\n\n**Conclusion and Interpretation**\n\nRoughly, AES Corporation sold and replaced its inventory **12.1 times** during FY2022.\n\nHowever, **this conventional inventory turnover ratio is not particularly meaningful for assessing AES Corporation's core business performance.**\n\n**Explanation:**\nAES Corporation is primarily a **power generation and utility company**. Its main business involves producing and selling electricity, not managing a stock of physical goods for resale. The \"inventory\" on its balance sheet ($1,055 million) is likely comprised of:\n*   **Fuel stocks** (e.g., natural gas, coal) to run its power plants.\n*   **Materials and supplies** for maintenance and operations.\n\nThe turnover of these items is a function of operational fuel consumption and maintenance schedules, not a measure of sales efficiency or market demand for a product line. A high or low ratio here doesn't indicate good or poor inventory management in the traditional retail or manufacturing sense. It is more an indicator of the scale and fuel mix of their operations. Therefore, while the ratio can be calculated, it is not a key performance indicator for a company like AES. Analysts would focus instead on metrics like capacity factor, plant availability, revenue per megawatt-hour, and operational margins.",
+      "input_tokens": 1832,
+      "output_tokens": 437,
+      "cost": 0.00037884,
+      "score": 0
+    },
+    {
+      "id": "financebench_id_10420",
+      "question": "Based on the information provided primarily in the statement of financial position and the statement of income, what is AES's FY2022 return on assets (ROA)? ROA is defined as: FY2022 net income / (average total assets between FY2021 and FY2022). Round your answer to two decimal places.",
+      "gold_answer": "-0.02",
+      "prediction": "Let's go step-by-step.\n\n---\n\n**1. Identify the needed numbers**\n\nFrom the **Consolidated Statements of Operations** for 2022:  \nNet income (loss) attributable to The AES Corporation = **$(546)** million  \nBut ROA uses **Net Income (loss)** before allocation to noncontrolling interests, which is:  \n**NET INCOME (LOSS)** = **$(505)** million for 2022.\n\nFrom the **Consolidated Balance Sheets**:  \nTotal assets 2022 = **$38,363** million  \nTotal assets 2021 = **$32,963** million\n\n---\n\n**2. Average total assets**\n\n\\[\n\\text{Average total assets} = \\frac{38,363 + 32,963}{2} = \\frac{71,326}{2} = 35,663\n\\]\n\n---\n\n**3. ROA calculation**\n\n\\[\n\\text{ROA} = \\frac{\\text{Net Income 2022}}{\\text{Average total assets}} = \\frac{-505}{35,663}\n\\]\n\n\\[\n\\text{ROA} \\approx -0.01416\n\\]\n\n---\n\n**4. Convert to percentage and round to two decimal places**\n\n\\[\n-0.01416 \\times 100\\% \\approx -1.42\\%\n\\]\n\n---\n\n**Final answer:**  \n\\[\n\\boxed{-1.42}\n\\]",
+      "input_tokens": 1854,
+      "output_tokens": 288,
+      "cost": 0.00034020000000000003,
+      "score": 0
+    },
+    {
+      "id": "financebench_id_06655",
+      "question": "What is Amazon's FY2017 days payable outstanding (DPO)? DPO is defined as: 365 * (average accounts payable between FY2016 and FY2017) / (FY2017 COGS + change in inventory between FY2016 and FY2017). Round your answer to two decimal places. Address the question by using the line items and information shown within the balance sheet and the P&L statement.",
+      "gold_answer": "93.86",
+      "prediction": "Let's go step-by-step.  \n\n**Step 1: Identify the formula**  \nDPO = \\( 365 \\times \\frac{\\text{Average Accounts Payable (2016, 2017)}}{\\text{COGS 2017} + \\Delta \\text{Inventory (2016 to 2017)}} \\)  \n\n**Step 2: Pull data from the financials**  \n\nFrom the **Balance Sheet**:  \n- Accounts Payable 2016 = $25,309 million  \n- Accounts Payable 2017 = $34,616 million  \n- Inventory 2016 = $11,461 million  \n- Inventory 2017 = $16,047 million  \n\nFrom the **Income Statement (COGS)**:  \n- COGS 2017 = $111,934 million  \n\n**Step 3: Compute average accounts payable**  \n\\[\n\\text{Avg AP} = \\frac{25,309 + 34,616}{2} = \\frac{59,925}{2} = 29,962.5\n\\]\n\n**Step 4: Compute change in inventory**  \n\\[\n\\Delta \\text{Inventory} = 16,047 - 11,461 = 4,586\n\\]\n\n**Step 5: Denominator**  \n\\[\n\\text{Denominator} = \\text{COGS 2017} + \\Delta \\text{Inventory} = 111,934 + 4,586 = 116,520\n\\]\n\n**Step 6: DPO**  \n\\[\n\\text{DPO} = 365 \\times \\frac{29,962.5}{116,520}\n\\]  \n\\[\n\\frac{29,962.5}{116,520} \\approx 0.25715\n\\]  \n\\[\n365 \\times 0.25715 \\approx 93.86\n\\]\n\n**Final answer:**  \n\\[\n\\boxed{93.86}\n\\]",
+      "input_tokens": 975,
+      "output_tokens": 399,
+      "cost": 0.00024822,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_08135",
+      "question": "What is Amazon's year-over-year change in revenue from FY2016 to FY2017 (in units of percents and round to one decimal place)? Calculate what was asked by utilizing the line items clearly shown in the statement of income.",
+      "gold_answer": "30.8%",
+      "prediction": "Let's go step-by-step.  \n\n**Step 1: Identify revenue for FY2016 and FY2017**  \nFrom the filing:  \n- **Total net sales** for 2016 = $135,987 million  \n- **Total net sales** for 2017 = $177,866 million  \n\n**Step 2: Calculate the change in revenue**  \nChange = 2017 revenue \u2212 2016 revenue  \n= 177,866 \u2212 135,987  \n= 41,879 million  \n\n**Step 3: Calculate year-over-year percentage change**  \nPercentage change = (Change / 2016 revenue) \u00d7 100  \n= (41,879 / 135,987) \u00d7 100  \n\u2248 30.798%  \n\n**Step 4: Round to one decimal place**  \n\u2248 30.8%  \n\n**Final answer:**  \n**30.8%**",
+      "input_tokens": 503,
+      "output_tokens": 186,
+      "cost": 0.0001225,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_08286",
+      "question": "By drawing conclusions from the information stated only in the income statement, what is Amazon's FY2019 net income attributable to shareholders (in USD millions)?",
+      "gold_answer": "$11588.00",
+      "prediction": "Based solely on the income statement provided, Amazon's FY2019 net income attributable to shareholders is **$11,588 million**.\n\nThis is explicitly stated as \"Net income\" for the year ended December 31, 2019.",
+      "input_tokens": 495,
+      "output_tokens": 47,
+      "cost": 8.246e-05,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_03882",
+      "question": "What is Amcor's year end FY2020 net AR (in USD millions)? Address the question by adopting the perspective of a financial analyst who can only use the details shown within the balance sheet.",
+      "gold_answer": "$1616.00",
+      "prediction": "Based solely on the provided balance sheet, Amcor's year-end FY2020 net accounts receivable (AR) is **$1,615.9 million**.\n\n**Analyst's Rationale:**\n1.  In a standard balance sheet, \"Trade receivables, net\" is the line item representing accounts receivable after accounting for allowances for doubtful accounts.\n2.  The balance sheet clearly shows \"Trade receivables, net\" under Current Assets for June 30, 2020, with a value of **$1,615.9**.\n3.  Since the question specifies using only details within the balance sheet, this is the definitive figure. No further calculation or reference to notes is required or permitted under this constraint.\n\n**Answer: $1,615.9 million**",
+      "input_tokens": 775,
+      "output_tokens": 158,
+      "cost": 0.00015274,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_01935",
+      "question": "What was the key agenda of the AMCOR's 8k filing dated 1st July 2022?",
+      "gold_answer": "Amcor Finance (USA), Inc. and Amcor Flexibles North America, Inc., entered into supplemental indentures relating to Guaranteed Senior Notes due 2026 and 2028. This involved the substitution of the Substitute Issuer (Amcor Flexibles North America) for the Former Issuer (Amcor Finance) and the assumption of covenants under the indentures. (In essence a novation agreement)",
+      "prediction": "Based on the provided filing, the key agenda of Amcor's 8-K filing dated July 1, 2022, was to report the **substitution of the issuer for two series of senior notes**.\n\nSpecifically, the filing announces that on June 30, 2022:\n1.  **Amcor Flexibles North America, Inc.** (the \"Substitute Issuer\") replaced **Amcor Finance (USA), Inc.** (the \"Former Issuer\") as the issuer of the 3.625% Notes due 2026 and the 4.500% Notes due 2028.\n2.  This was effected through two Supplemental Indentures (a \"Second Supplemental Indenture\" and a \"First Supplemental Indenture\") to the existing 2016 and 2019 Indentures, respectively.\n3.  The Substitute Issuer assumed all the covenants and obligations of the Former Issuer under these notes.\n\nIn summary, the filing's primary purpose was to disclose a corporate restructuring step where the obligation for specific debt securities was transferred from one wholly-owned subsidiary of Amcor plc to another.",
+      "input_tokens": 1389,
+      "output_tokens": 226,
+      "cost": 0.00025774,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_00799",
+      "question": "Has AMCOR's quick ratio improved or declined between FY2023 and FY2022? If the quick ratio is not something that a financial analyst would ask about a company like this, then state that and explain why.",
+      "gold_answer": "The quick ratio has slightly improved from 0.67 times to 0.69 times between FY 2023 and FY 2022.(3.4% jump)",
+      "prediction": "Let\u2019s calculate the quick ratio for both years and then assess whether it\u2019s a relevant metric for a company like Amcor.  \n\n**Quick Ratio Formula:**  \n\\[\n\\text{Quick Ratio} = \\frac{\\text{Cash + Marketable Securities + Trade Receivables, net}}{\\text{Current Liabilities}}\n\\]  \nHere, \u201cmarketable securities\u201d aren\u2019t shown separately, so we\u2019ll use **Cash + Trade Receivables** as the numerator (common simplification if no short-term investments are listed).  \n\n---\n\n**FY2022:**  \nCash = $775  \nTrade receivables = $1,935  \nCurrent liabilities = $5,103  \n\n\\[\n\\text{Quick Ratio}_{2022} = \\frac{775 + 1,935}{5,103} = \\frac{2,710}{5,103} \\approx 0.53\n\\]\n\n---\n\n**FY2023:**  \nCash = $689  \nTrade receivables = $1,875  \nCurrent liabilities = $4,476  \n\n\\[\n\\text{Quick Ratio}_{2023} = \\frac{689 + 1,875}{4,476} = \\frac{2,564}{4,476} \\approx 0.57\n\\]\n\n---\n\n**Comparison:**  \n2022: 0.53  \n2023: 0.57  \n\nThe quick ratio **improved** slightly from 0.53 to 0.57.\n\n---\n\n**Relevance for a company like Amcor:**  \nAmcor is a packaging manufacturer with significant inventory (over $2.2 billion in each year). The quick ratio excludes inventory, which could be misleading because inventory is a major part of their working capital cycle and is often liquid for such a business (raw materials and finished goods can be sold).  \n\nFinancial analysts covering manufacturing or packaging firms would more commonly look at the **current ratio** (which includes inventory) or focus on **operating working capital metrics** (receivables + inventory \u2013 payables) rather than the quick ratio, since inventory is a normal and necessary part of their operations and not necessarily illiquid.  \n\nThat said, the quick ratio is still sometimes examined to assess short-term liquidity without inventory, but it\u2019s less emphasized than in sectors like services or technology where inventory is minimal.  \n\n**Final answer:**  \nThe quick ratio improved from 0.53 to 0.57, but for a manufacturing firm like Amcor, analysts would typically focus more on the current ratio or operating working capital because inventory is a key component of their liquidity.",
+      "input_tokens": 658,
+      "output_tokens": 521,
+      "cost": 0.000238,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_01079",
+      "question": "What are major acquisitions that AMCOR has done in FY2023, FY2022 and FY2021?",
+      "gold_answer": "Amcor completed these acquisitions during FY2023:\n-100% equity interest of a flexibles manufacturing company in the Czech Republic\n- 100% equity interest in a medical device packaging manufacturing site in\nShanghai, China.\n-acquisition of a New Zealand-based leading manufacturer of state-of-the-art, automated protein\npackaging machines.",
+      "prediction": "Based on the provided filing, here are the major acquisitions and divestitures for the fiscal years mentioned:\n\n**FY2023 (Year ended June 30, 2023)**\nAMCOR completed three major acquisitions:\n1.  **A Czech Republic flexible packaging company** (August 1, 2022) for $59 million.\n2.  **A medical device packaging site in Shanghai, China** (March 17, 2023) for up to $60 million (including $20 million contingent).\n3.  **A New Zealand-based protein packaging machine manufacturer** (May 31, 2023) for up to $45 million (including $13 million contingent).\n\n*Additionally, AMCOR completed the **sale of its Russian business** in December 2022.*\n\n**FY2022 (Year ended June 30, 2022)**\nThe filing does not describe any major acquisitions for FY2022. It notes the **disposal of non-core assets in the Flexibles segment** during the third quarter, resulting in a $10 million expense.\n\n**FY2021 (Year ended June 30, 2021)**\nThe provided excerpt from the FY2023 filing does not contain any information about acquisitions or divestitures for FY2021.\n\n**Summary Table:**\n\n| Fiscal Year | Major Acquisitions | Major Divestitures |\n| :--- | :--- | :--- |\n| **FY2023** | 1. Czech flexible packaging plant<br>2. Shanghai medical device packaging site<br>3. New Zealand protein packaging machine maker | Sale of Russian business |\n| **FY2022** | None disclosed in this excerpt | Disposal of non-core Flexibles assets |\n| **FY2021** | Information not provided in this excerpt | Information not provided in this excerpt |",
+      "input_tokens": 978,
+      "output_tokens": 370,
+      "cost": 0.00024052000000000003,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_01148",
+      "question": "What industry does AMCOR primarily operate in?",
+      "gold_answer": "Amcor is a global leader in packaging production for various use cases.",
+      "prediction": "Based on the provided filing, AMCOR primarily operates in the **packaging industry**, specifically focusing on **responsible packaging for fast-moving consumer goods**.\n\nThe key evidence from the text includes:\n*   The company describes itself as \"a global leader in developing and producing responsible packaging\" for a wide range of products.\n*   Its business strategy emphasizes a \"focused portfolio\" with \"a focus on **primary packaging for fast-moving consumer goods**.\"\n*   It references being \"the world\u2019s first **packaging company**\" to make a specific sustainability pledge.\n\n**Answer:** AMCOR operates in the packaging industry.",
+      "input_tokens": 710,
+      "output_tokens": 124,
+      "cost": 0.00013412000000000002,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_00684",
+      "question": "Does AMCOR have an improving gross margin profile as of FY2023? If gross margin is not a useful metric for a company like this, then state that and explain why.",
+      "gold_answer": "No. For AMCOR there has been a slight decline in gross margins by 0.8%.",
+      "prediction": "Based on the provided financial data, **AMCOR does not have an improving gross margin profile as of FY2023.**\n\nHere is the analysis:\n\n**Gross Margin Calculation:**\n*   **FY2021:** Gross Profit ($2,732) / Net Sales ($12,861) = **21.2%**\n*   **FY2022:** Gross Profit ($2,820) / Net Sales ($14,544) = **19.4%**\n*   **FY2023:** Gross Profit ($2,725) / Net Sales ($14,694) = **18.5%**\n\n**Conclusion:** The gross margin has declined for two consecutive years, from 21.2% in FY2021 to 18.5% in FY2023. This indicates a deteriorating, not improving, gross margin profile.\n\n**Is Gross Margin a Useful Metric for AMCOR?**\n**Yes, gross margin is a critically useful and important metric for a company like AMCOR.**\n\nAMCOR is a global packaging manufacturer. Its business involves purchasing raw materials (like resins, metals, paper), converting them into packaging products, and selling them. The gross margin directly measures the core profitability of this production process after accounting for the direct cost of materials and labor.\n\nA declining gross margin, as seen here, signals that the company is facing pressures such as:\n*   **Rising input costs** (e.g., resin, energy, aluminum) that it cannot fully pass on to customers through price increases.\n*   **Competitive pricing pressures** in its markets.\n*   **Product mix shifts** toward lower-margin products.\n\nTherefore, the trend in gross margin is a key indicator of AMCOR's pricing power, cost control, and the fundamental efficiency of its manufacturing operations. The consistent decline is a point of concern that management would need to address.",
+      "input_tokens": 429,
+      "output_tokens": 373,
+      "cost": 0.00016450000000000001,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_01936",
+      "question": "What is the nature & purpose of AMCOR's restructuring liability as oF Q2 of FY2023 close?",
+      "gold_answer": "87% of the total restructuring liability is related Employee liabilities.",
+      "prediction": "Based on the provided filing, the nature and purpose of AMCOR's restructuring liability as of the Q2 FY2023 close (December 31, 2022) is as follows:\n\n**Nature:** The liability represents accrued expenses for costs associated with ongoing restructuring plans. It is primarily comprised of:\n1.  **Employee Costs** (severance, termination benefits) \u2013 the largest component ($81 million).\n2.  **Other Costs** (likely including lease terminations, contract cancellations) \u2013 $10 million.\n3.  **Fixed Asset Related Costs** (likely asset impairments or costs to dispose of assets) \u2013 $2 million.\n\n**Purpose:** The purpose of the liability is to fund and account for two main restructuring initiatives:\n1.  **Restructuring activities related to the Russia-Ukraine conflict** (the primary driver for the period ending December 31, 2022).\n2.  **The tail-end of expenses from the 2019 plan for integrating the acquired Bemis operations**, which was substantially completed by the end of fiscal year 2022.\n\nThe company classifies these accruals as **current and non-current liabilities**, with the majority expected to be paid in cash within the next twelve months. These costs are primarily incurred within the **Flexibles reportable segment**.",
+      "input_tokens": 428,
+      "output_tokens": 262,
+      "cost": 0.00013328000000000002,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_01928",
+      "question": "What Was AMCOR's Adjusted Non GAAP EBITDA for FY 2023",
+      "gold_answer": "AMCOR's Adj. EBITDA was $2,018mn in FY 2023",
+      "prediction": "Based on the provided filing, AMCOR's Adjusted Non-GAAP EBITDA for the fiscal year ended June 30, 2023, was **$2,018 million**.\n\nThis figure is explicitly stated in the \"Adjusted EBITDA, EBIT, Net income and EPS\" section of the table for the \"Twelve Months Ended June 30, 2023.\"",
+      "input_tokens": 959,
+      "output_tokens": 74,
+      "cost": 0.00015498,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_01930",
+      "question": "How much was the Real change in Sales for AMCOR in FY 2023 vs FY 2022, if we exclude the impact of FX movement, passthrough costs and one-off items?",
+      "gold_answer": "The Real Growth was flat in FY 2023 vs FY 2022.",
+      "prediction": "Based on the provided data, the real change in sales for AMCOR in FY 2023 vs FY 2022, excluding the impact of FX, pass-through costs, and one-off items, is the **Comparable Constant Currency Growth**.\n\nFor the **Twelve Months Ended June 30 (Fiscal Year 2023)**, the total Comparable Constant Currency Growth is **0%** (rounded from the detailed calculation).\n\n**Here is the breakdown:**\n\nThe question asks for the change excluding:\n1.  **FX Movement:** Removed by using \"Constant Currency Growth.\"\n2.  **Passthrough Costs:** Removed by adjusting from \"Constant Currency\" to \"Comparable Constant Currency.\"\n3.  **One-off items (Items affecting comparability):** Also removed in the \"Comparable Constant Currency\" figure.\n\nTherefore, the relevant metric is **\"Comparable Constant Currency Growth %.\"**\n\nFor the full fiscal year (Twelve Months Ended June 30):\n*   **Total Company Growth:** **0%** (shown in the \"Total\" column).\n*   *Component View:*\n    *   Flexibles: **1%**\n    *   Rigid Packaging: **-3%**\n\n**Answer: The real change in sales for AMCOR in FY 2023 was approximately 0% on a comparable constant currency basis.**",
+      "input_tokens": 359,
+      "output_tokens": 274,
+      "cost": 0.00012698,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_03069",
+      "question": "Answer the following question as if you are an equity research analyst and have lost internet connection so you do not have access to financial metric providers. According to the details clearly outlined within the P&L statement and the statement of cash flows, what is the FY2015 depreciation and amortization (D&A from cash flow statement) % margin for AMD?",
+      "gold_answer": "4.2%",
+      "prediction": "Based solely on the provided financial statements:\n\n**Step 1: Identify the relevant figure.**  \nFrom the Consolidated Statements of Cash Flows for the year ended December 26, 2015, the line item \"Depreciation and amortization\" is **$167 million**.\n\n**Step 2: Identify the relevant revenue figure for margin calculation.**  \nFrom the Consolidated Statements of Operations for the same period, Net revenue for FY2015 is **$3,991 million**.\n\n**Step 3: Calculate the % margin.**  \n\\[\n\\text{D&A \\% margin} = \\frac{\\text{Depreciation and amortization}}{\\text{Net revenue}} \\times 100\n\\]\n\\[\n\\text{D&A \\% margin} = \\frac{167}{3,991} \\times 100 \\approx 4.18\\%\n\\]\n\n**Final Answer:**  \nAMD's FY2015 depreciation and amortization (D&A) % margin was **approximately 4.2%**.",
+      "input_tokens": 1045,
+      "output_tokens": 198,
+      "cost": 0.00020174,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_00222",
+      "question": "Does AMD have a reasonably healthy liquidity profile based on its quick ratio for FY22? If the quick ratio is not relevant to measure liquidity, please state that and explain why.",
+      "gold_answer": "Yes. The quick ratio is 1.57, calculated as (cash and cash equivalents+Short term investments+Accounts receivable, net+receivables from related parties)/ (current liabilities).",
+      "prediction": "Based on the provided Consolidated Balance Sheet for FY22 (December 31, 2022), AMD's **quick ratio is not the most relevant primary measure of its liquidity** in this specific case.\n\n**Explanation:**\n\nThe quick ratio (or acid-test ratio) measures a company's ability to meet its short-term obligations using its most liquid assets (cash & equivalents, short-term investments, and accounts receivable). It excludes inventories and prepaid expenses.\n\n*   **Quick Assets (FY22):**\n    *   Cash and cash equivalents: $4,835\n    *   Short-term investments: $1,020\n    *   Accounts receivable, net: $4,126\n    *   **Total Quick Assets = $9,981**\n\n*   **Current Liabilities (FY22):** $6,369\n\n*   **Quick Ratio = $9,981 / $6,369 = 1.57**\n\nA ratio of 1.57 is generally considered healthy (above 1.0), indicating that AMD had $1.57 in liquid assets for every $1 of current liabilities.\n\n**Why it's not the most relevant measure here:**\n\nThe more striking and relevant feature of AMD's FY22 balance sheet is the **massive increase in Goodwill ($24,177) and Acquisition-related intangibles ($24,118)** compared to FY21. This is a direct result of AMD's acquisition of Xilinx, which closed in 2022.\n\nThis transformative acquisition fundamentally changed the company's capital structure and asset profile. The primary liquidity event in FY22 was not about managing working capital in the ordinary course of business, but about **financing and integrating a major acquisition**.\n\n**A more complete assessment of liquidity would need to consider:**\n\n1.  **The source of acquisition financing:** The balance sheet shows a significant increase in long-term debt (from $1M to $2,467M), indicating AMD used debt to help fund the acquisition. Analyzing liquidity requires understanding the terms and covenants of this new debt.\n2.  **Cash flow statement:** The most relevant measure of liquidity post-acquisition is the **Statement of Cash Flows**, which is not provided here. It would show cash generated from operations, which is the true source of ongoing liquidity to service debt and run the business.\n3.  **Overall financial strength:** Post-acquisition, AMD's balance sheet is significantly larger and more complex. The focus shifts from a simple quick ratio to metrics like **free cash flow**, **debt-to-equity ratios** (Total Liabilities / Total Equity = ~$12,830 / $54,750 = 0.23, which is very low), and **earnings coverage ratios**.\n\n**Conclusion:**\n\nWhile the calculated quick ratio of **1.57 appears healthy on its face**, it is not the most relevant metric to assess AMD's liquidity profile for FY22. The company underwent a transformative acquisition, making analysis of its capital structure, debt terms, and operating cash flows far more important for evaluating its liquidity and financial health.",
+      "input_tokens": 581,
+      "output_tokens": 619,
+      "cost": 0.00025466000000000003,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_00995",
+      "question": "What are the major products and services that AMD sells as of FY22?",
+      "gold_answer": "AMD sells server microprocessors (CPUs) and graphics processing units (GPUs), data processing units (DPUs), Field Programmable Gate Arrays (FPGAs), and Adaptive System-on-Chip (SoC) products for data centers; CPUs, accelerated processing units (APUs) that integrate CPUs and GPUs, and chipsets for desktop and notebook personal computers; discrete GPUs, and semi-custom SoC products and development services; and embedded CPUs, GPUs, APUs, FPGAs, and Adaptive SoC products.",
+      "prediction": "Based on the provided excerpt from AMD's FY22 Annual Report (Form 10-K), the company's major products and services are:\n\n1.  **Data Center Products:** Server microprocessors (CPUs), graphics processing units (GPUs), data processing units (DPUs), Field Programmable Gate Arrays (FPGAs), and Adaptive System-on-Chip (SoC) products.\n\n2.  **Client Products:** CPUs, accelerated processing units (APUs\u2014which integrate CPUs and GPUs), and chipsets for desktop and notebook personal computers.\n\n3.  **Gaming and Custom Products:** Discrete GPUs, and semi-custom SoC products and development services.\n\n4.  **Embedded Products:** Embedded CPUs, GPUs, APUs, FPGAs, and Adaptive SoC products.\n\nAdditionally, the filing notes that AMD may, from time to time, also **sell or license portions of its intellectual property (IP) portfolio**.",
+      "input_tokens": 801,
+      "output_tokens": 193,
+      "cost": 0.00016618,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_01198",
+      "question": "What drove revenue change as of the FY22 for AMD?",
+      "gold_answer": "In 2022, AMD reported Higher sales of their EPYC server processors, higher semi-custom product sales, and the inclusion of Xilinx embedded product sales",
+      "prediction": "Based on the provided filing excerpt, the revenue change for AMD in FY22 was driven by the following factors:\n\n**Primary Drivers of Revenue Increase:**\n*   **Data Center segment revenue increased by 64%**, primarily due to higher sales of EPYC server processors.\n*   **Embedded segment revenue saw a significant increase**, driven by the inclusion of Xilinx embedded product sales following AMD's acquisition of Xilinx in February 2022.\n*   **Gaming segment revenue increased by 21%**, primarily due to higher semi-custom product sales.\n\n**Partially Offset By:**\n*   **Client segment revenue decreased by 10%**, primarily due to lower processor shipments driven by a weak PC market and significant inventory correction actions across the PC supply chain.\n\n**Overall Result:**\nThese factors combined to produce a **44% increase in net revenue**, from $16.4 billion in 2021 to $23.6 billion in 2022.",
+      "input_tokens": 1143,
+      "output_tokens": 196,
+      "cost": 0.00021490000000000002,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_00917",
+      "question": "What drove operating margin change as of the FY22 for AMD? If operating margin is not a useful metric for a company like this, then please state that and explain why.",
+      "gold_answer": "The decrease in AMD's operating income was primarily driven by amortization of intangible assets associated with the Xilinx acquisition",
+      "prediction": "Based on the provided filing, the **primary driver of AMD's operating margin change in FY22 was the amortization of intangible assets associated with the acquisition of Xilinx.**\n\nHere is the breakdown:\n\n*   **Operating income** fell from $3.6 billion in 2021 to $1.3 billion in 2022.\n*   The filing explicitly states: *\"The decrease in operating income was primarily driven by amortization of intangible assets associated with the Xilinx acquisition.\"*\n*   This significant non-cash accounting expense reduced profitability as measured by operating income and, consequently, operating margin.\n\n**Is operating margin a useful metric for AMD in this context?**\n\n**Yes, operating margin remains a useful metric, but with a critical caveat.** It is essential to understand *why* it changed.\n\nFor a company like AMD undergoing a major strategic acquisition (Xilinx), the standard GAAP operating margin is heavily impacted by large, non-cash, acquisition-related expenses (like intangible asset amortization). Therefore, while the GAAP operating margin accurately reflects accounting results, it may not best represent the **underlying operational performance and profitability** of the combined business.\n\nManagement and analysts often look at **non-GAAP measures** (such as operating income and margin excluding amortization of acquired intangibles and other acquisition-related costs) to assess the core business performance and facilitate period-to-period comparisons. The filing's focus on the amortization expense as the primary driver signals that management views it as a significant distorting factor in the year-over-year comparison.\n\n**In summary:**\nThe operating margin declined primarily due to Xilinx-related intangible amortization. Operating margin is still a useful metric, but for a company that has just completed a large acquisition, it must be analyzed in conjunction with non-GAAP adjustments to separate ongoing operational performance from the financial impacts of the acquisition accounting.",
+      "input_tokens": 1166,
+      "output_tokens": 379,
+      "cost": 0.00026936,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_01279",
+      "question": "Among operations, investing, and financing activities, which brought in the most (or lost the least) cash flow for AMD in FY22?",
+      "gold_answer": "In 2022, AMD brought in the most cashflow from Operations",
+      "prediction": "In FY22, AMD's **operating activities** brought in the most cash flow.  \n\nFrom the filing:  \n- **Net cash provided by operating activities**: $3,565 million  \n- **Net cash provided by (used in) investing activities**: $1,999 million  \n- **Net cash used in financing activities**: ($3,264) million  \n\nOperating activities generated the highest positive cash flow.",
+      "input_tokens": 708,
+      "output_tokens": 83,
+      "cost": 0.00012236000000000001,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_00563",
+      "question": "From FY21 to FY22, excluding Embedded, in which AMD reporting segment did sales proportionally increase the most?",
+      "gold_answer": "Data Center",
+      "prediction": "To determine which AMD reporting segment (excluding Embedded) had the largest proportional increase in sales from FY21 to FY22, we compare the year-over-year revenue growth rates for Data Center, Client, and Gaming.\n\n**Step 1: Gather revenue figures (in millions)**\n\nFrom the table:\n\n- **Data Center**  \n  FY21: $3,694  \n  FY22: $6,043  \n\n- **Client**  \n  FY21: $6,887  \n  FY22: $6,201  \n\n- **Gaming**  \n  FY21: $5,607  \n  FY22: $6,805  \n\n**Step 2: Calculate proportional increase (growth rate)**  \n\n- **Data Center growth rate**  \n  = (6,043 \u2212 3,694) / 3,694  \n  = 2,349 / 3,694  \n  \u2248 63.6%  \n\n- **Client growth rate**  \n  = (6,201 \u2212 6,887) / 6,887  \n  = (\u2212686) / 6,887  \n  \u2248 \u22129.96% (decrease)  \n\n- **Gaming growth rate**  \n  = (6,805 \u2212 5,607) / 5,607  \n  = 1,198 / 5,607  \n  \u2248 21.4%  \n\n**Step 3: Compare growth rates (excluding Embedded)**  \n- Data Center: +63.6%  \n- Gaming: +21.4%  \n- Client: decreased  \n\n**Step 4: Conclusion**  \nThe segment with the largest proportional increase in sales from FY21 to FY22, excluding Embedded, is **Data Center**.\n\n**Answer:** Data Center",
+      "input_tokens": 679,
+      "output_tokens": 356,
+      "cost": 0.00019474000000000002,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_00757",
+      "question": "Did AMD report customer concentration in FY22?",
+      "gold_answer": "Yes, one customer accounted for 16% of consolidated net revenue",
+      "prediction": "Yes, AMD reported customer concentration for the fiscal year ended December 31, 2022. Specifically, one customer accounted for **16%** of AMD's consolidated net revenue for that year. The filing notes that sales to this customer consisted of products from AMD's Gaming segment and that the loss of this customer would have a material adverse effect on the business.",
+      "input_tokens": 724,
+      "output_tokens": 72,
+      "cost": 0.00012152000000000002,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_00476",
+      "question": "Which debt securities are registered to trade on a national securities exchange under American Express' name as of 2022?",
+      "gold_answer": "There are none",
+      "prediction": "Based on the provided section of the Form 10-K filing, **no debt securities are listed as being registered to trade on a national securities exchange under American Express' name as of 2022.**\n\nThe only security explicitly registered pursuant to Section 12(b) of the Act (for trading on a national exchange) is:\n*   **Common Shares (par value $0.20 per Share)** - Trading on the New York Stock Exchange under the symbol \"AXP.\"\n\nThe filing states \"Securities registered pursuant to section 12(g) of the Act: None,\" which covers securities not listed on an exchange but traded over-the-counter. The absence of any other listings in the 12(b) section indicates that, as of this filing, American Express did not have any debt securities (such as notes or bonds) registered for trading on a national securities exchange like the NYSE.",
+      "input_tokens": 1023,
+      "output_tokens": 178,
+      "cost": 0.00019306000000000003,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_01028",
+      "question": "What are the geographies that American Express primarily operates in as of 2022?",
+      "gold_answer": "United States, EMEA, APAC, and LACC",
+      "prediction": "Based on the filing, American Express primarily operates in the following geographic regions as of 2022:\n\n1.  **United States**\n2.  **EMEA** (Europe, the Middle East and Africa)\n3.  **APAC** (Asia Pacific, Australia and New Zealand)\n4.  **LACC** (Latin America, Canada and the Caribbean)\n\nThe filing also includes an \"Other Unallocated\" category, which consists of net costs not directly allocated to these specific geographic regions.",
+      "input_tokens": 471,
+      "output_tokens": 102,
+      "cost": 9.45e-05,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_00723",
+      "question": "Does AMEX have an improving operating margin profile as of 2022? If operating margin is not a useful metric for a company like this, then state that and explain why.",
+      "gold_answer": "Performance is not measured through operating margin",
+      "prediction": "Based on the provided income statement data, **American Express (AMEX) does not have an improving operating margin profile as of 2022.** In fact, its operating margin declined significantly from 2021 to 2022.\n\nHere is the calculation of operating margin (using the standard formula: Pretax Income / Total Revenues net of interest expense):\n\n*   **2020:** $4,296 / $36,087 = **11.9%**\n*   **2021:** $10,689 / $42,380 = **25.2%**\n*   **2022:** $9,585 / $52,862 = **18.1%**\n\n**Analysis:**\nWhile the margin improved dramatically from 2020 to 2021 (a pandemic recovery year), it contracted by over 7 percentage points from 2021 to 2022. The primary driver is that **expenses grew faster than revenues**. Total revenues net of interest expense increased by 24.7% from 2021 to 2022, but total expenses increased by 24.1%. Key expense lines like **Card Member rewards** and **Salaries and employee benefits** saw particularly large increases.\n\n**Is Operating Margin a Useful Metric for AMEX?**\n**Yes, operating margin (or pretax margin) is a useful and critical metric for AMEX,** but it must be analyzed alongside other key banking metrics. Unlike a pure transaction processor, AMEX operates a \"closed-loop\" network where it:\n1.  **Issues cards** (taking on credit risk for loans and receivables),\n2.  **Processes transactions** for merchants, and\n3.  **Charges card fees** to customers.\n\nTherefore, a complete assessment requires looking at more than just operating margin. The most important additional metrics are:\n\n1.  **Net Interest Income (NII):** As a lender, the spread between the interest it earns on Card Member loans and what it pays on deposits/debt is crucial. NII grew significantly in 2022.\n2.  **Provisions for Credit Losses:** This is a major expense unique to lenders. It represents the company's expectation of future loan losses. The large shift from a *negative* provision (income) in 2021 to a positive $2.2 billion expense in 2022 was a major reason for the decline in pretax income and margin. This is a key cyclical factor.\n3.  **Discount Revenue:** This is AMEX's core fee from merchants and its largest revenue line. Its growth is a fundamental sign of network strength.\n4.  **Return on Equity (ROE):** A comprehensive measure of profitability for a financial institution.\n\n**Conclusion:**\nAMEX's operating (pretax) margin deteriorated in 2022, primarily due to a normalization of credit loss provisions and high growth in reward and operating expenses. While operating margin is a valid metric, for a comprehensive view of AMEX's performance as a hybrid financial services/network company, one must **integrate the analysis of operating margin with trends in Net Interest Income and Provisions for Credit Losses.**",
+      "input_tokens": 789,
+      "output_tokens": 640,
+      "cost": 0.00028966,
+      "score": 0
+    },
+    {
+      "id": "financebench_id_00720",
+      "question": "What drove gross margin change as of the FY2022 for American Express? If gross margin is not a useful metric for a company like this, then please state that and explain why.",
+      "gold_answer": "Performance is not measured through gross margin",
+      "prediction": "Based on the provided financial statements, **gross margin is not a standard or particularly useful metric for American Express**, and it is not presented in the filing. Here\u2019s why and what the relevant drivers of profitability are instead.\n\n### Why Gross Margin Is Not Useful for American Express\n1.  **Business Model Difference:** American Express is primarily a payments network and card issuer, not a traditional product seller. \"Gross margin\" (Revenue minus Cost of Goods Sold) is a concept designed for companies that sell physical goods or have clear direct production costs. Amex does not have a standard \"Cost of Goods Sold\" line item.\n2.  **Revenue and Cost Structure:** Amex's main revenue streams (discount revenue, net card fees, interest income) are not paired with a directly attributable \"cost of sale.\" Their largest expenses (like Card Member rewards and credit loss provisions) are fundamental to their service model but are not equivalent to COGS.\n\n### The Correct Profitability Metrics & What Drove Change in FY2022\nInstead of gross margin, analysts focus on **pretax income** and its components. The key drivers of the year-over-year change from 2021 to 2022 are clear in the statement:\n\n**1. Total Revenues Net of Interest Expense increased sharply (+24.7%, from $42,380M to $52,862M), driven by:**\n*   **Strong growth in Non-Interest Revenues:** Especially **Discount Revenue** (up +25.1%), indicating higher Card Member spending.\n*   **Significant increase in Net Interest Income:** Due to rising interest rates and loan growth, **Interest Income** rose sharply while Interest Expense grew from a low base.\n\n**2. Provisions for Credit Losses shifted dramatically:**\n*   In 2021, Amex had a **net benefit (release)** of **$(1,419)M**.\n*   In 2022, it recorded a **net expense (provision)** of **$2,182M**.\n*   This swing of **+$3,601M** is the single largest negative factor affecting pretax income year-over-year, reflecting a normalization of credit reserves and a less favorable economic outlook compared to 2021.\n\n**3. Expenses grew significantly (+24.1%), largely in line with revenue growth:**\n*   **Card Member rewards** (the largest expense) grew +27.2%, directly tied to increased spending volume.\n*   Most other expense categories (Business Development, Salaries, etc.) also increased as business activity expanded.\n\n### Conclusion\nThe change in American Express's core profitability from 2021 to 2022 was driven by:\n*   **Positive Drivers:** Exceptional growth in **revenues** (discount revenue and net interest income).\n*   **Negative Driver:** A major headwind from the **swing in credit loss provisions** from a large release to a significant expense.\n*   **Neutral Factor:** **Expenses grew in tandem** with the increased business volume.\n\nThe net result was that despite strong revenue growth, **pretax income decreased (-10.3%)** from 2021 to 2022, primarily due to the normalization of credit costs.",
+      "input_tokens": 790,
+      "output_tokens": 658,
+      "cost": 0.00029484000000000004,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_01351",
+      "question": "How much has the effective tax rate of American Express changed between FY2021 and FY2022?",
+      "gold_answer": "The effective tax rate for American Express has changed/dropped from 24.6% in FY 2021 to 21.6% in FY 2022.",
+      "prediction": "The effective tax rate decreased from **24.6% in FY2021** to **21.6% in FY2022**, representing a decrease of **3.0 percentage points**.",
+      "input_tokens": 1013,
+      "output_tokens": 38,
+      "cost": 0.00015246000000000001,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_01964",
+      "question": "What was the largest liability in American Express's Balance Sheet in 2022?",
+      "gold_answer": "Customer deposits",
+      "prediction": "Based on the provided balance sheet for American Express in 2022, the largest liability was **Customer deposits**, which amounted to **$110,239 million**.",
+      "input_tokens": 763,
+      "output_tokens": 32,
+      "cost": 0.00011578,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_01981",
+      "question": "Was American Express able to retain card members during 2022?",
+      "gold_answer": "Yes",
+      "prediction": "Yes, American Express was able to retain card members during 2022. The filing states that \"Card Member retention remained high,\" which was a factor contributing to the 17% year-over-year increase in net card fees. This high retention, along with record new card acquisitions, demonstrates the success of their investments in premium value propositions.",
+      "input_tokens": 993,
+      "output_tokens": 67,
+      "cost": 0.00015778,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_05718",
+      "question": "How much (in USD billions) did American Water Works pay out in cash dividends for FY2020? Compute or extract the answer by primarily using the details outlined in the statement of cash flows.",
+      "gold_answer": "$0.40",
+      "prediction": "Based on the Consolidated Statements of Cash Flows provided, American Water Works Company, Inc. paid **$389 million** in cash dividends for FY2020.\n\nThis is found in the \"CASH FLOWS FROM FINANCING ACTIVITIES\" section under the line item \"Dividends paid\" for the year 2020.\n\nIn USD billions, this amount is **$0.389 billion**.\n\n**Answer:** $0.389 billion",
+      "input_tokens": 874,
+      "output_tokens": 88,
+      "cost": 0.00014700000000000002,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_04254",
+      "question": "Basing your judgments off of the cash flow statement and the income statement, what is American Water Works's FY2021 unadjusted operating income + depreciation and amortization from the cash flow statement (unadjusted EBITDA) in USD millions?",
+      "gold_answer": "$1832.00",
+      "prediction": "Based on the provided financial statements, American Water Works's FY2021 unadjusted operating income + depreciation and amortization (unadjusted EBITDA) is **$1,832 million**.\n\nHere is the calculation:\n\n*   **Operating Income (from Income Statement):** $1,196 million\n*   **Depreciation and Amortization (from Cash Flow Statement):** $636 million\n*   **Unadjusted EBITDA:** $1,196 + $636 = **$1,832 million**",
+      "input_tokens": 1311,
+      "output_tokens": 100,
+      "cost": 0.00021154000000000002,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_00070",
+      "question": "Does American Water Works have positive working capital based on FY2022 data? If working capital is not a useful or relevant metric for this company, then please state that and explain why.",
+      "gold_answer": "No, American Water Works had negative working capital of -$1561M in FY 2022.",
+      "prediction": "Based on the FY2022 data, **American Water Works does have positive working capital.**\n\n**Calculation:**\n*   **Current Assets (2022):** $1,250 million\n*   **Current Liabilities (2022):** $2,811 million\n*   **Working Capital (Current Assets - Current Liabilities):** $1,250 - $2,811 = **- $1,561 million**\n\n**Important Note:** While the calculation shows **negative working capital** (-$1,561 million), this is not necessarily a sign of financial weakness for a regulated utility like American Water Works. In fact, it is common and can be a result of their business model.\n\n**Why Working Capital is Less Relevant for This Company:**\n1.  **Regulated Utility Model:** American Water Works operates as a regulated public utility. Its rates and revenue are approved by government commissions to ensure stability and reliability, not short-term liquidity. This provides predictable cash flow.\n2.  **Capital-Intensive Nature:** The company's primary assets are long-term property, plant, and equipment (PP&E), which make up the vast majority of its asset base ($23,223 million net). Financial health is more about the ability to fund these long-term investments and maintain infrastructure, not managing short-term inventory or receivables cycles.\n3.  **Stable Long-Term Financing:** The company is heavily financed with long-term debt and equity (Total Capitalization of $18,622 million), which is appropriate for funding long-lived infrastructure assets. The significant level of short-term debt ($1,175 million) is often used as a temporary, low-cost financing bridge and is routinely rolled over or refinanced with long-term instruments.\n4.  **Industry Norm:** Negative working capital is typical for utilities because they have low inventories, collect receivables relatively quickly from a captive customer base, and use short-term debt as a regular part of their capital structure.\n\n**Conclusion:**\nYes, based on a strict calculation, American Water Works has **negative working capital** for FY2022. However, **working capital is not a particularly useful or relevant standalone metric for evaluating the liquidity or financial health of this regulated utility.** Analysts would focus more on cash flow from operations, coverage ratios (interest coverage, fixed charge coverage), the regulatory structure, and the company's access to capital markets for its long-term funding needs.",
+      "input_tokens": 835,
+      "output_tokens": 486,
+      "cost": 0.00025298000000000003,
+      "score": 0
+    },
+    {
+      "id": "financebench_id_02608",
+      "question": "In agreement with the information outlined in the income statement, what is the FY2015 - FY2017 3 year average net profit margin (as a %) for Best Buy? Answer in units of percents and round to one decimal place.",
+      "gold_answer": "2.8%",
+      "prediction": "Let\u2019s go step-by-step.\n\n---\n\n**1. Identify net earnings attributable to Best Buy shareholders for each year**  \nFrom the income statement:  \n\n- FY2015 (Jan 31, 2015): $1,233 million  \n- FY2016 (Jan 30, 2016): $897 million  \n- FY2017 (Jan 28, 2017): $1,228 million  \n\n---\n\n**2. Identify revenue for each year**  \n\n- FY2015: $40,339 million  \n- FY2016: $39,528 million  \n- FY2017: $39,403 million  \n\n---\n\n**3. Calculate net profit margin for each year**  \n\nNet profit margin = (Net earnings attributable to shareholders) \u00f7 Revenue \u00d7 100%  \n\n- FY2015: \\( \\frac{1,233}{40,339} \\times 100\\% \\approx 3.057\\% \\)  \n- FY2016: \\( \\frac{897}{39,528} \\times 100\\% \\approx 2.269\\% \\)  \n- FY2017: \\( \\frac{1,228}{39,403} \\times 100\\% \\approx 3.117\\% \\)  \n\n---\n\n**4. Calculate 3-year average net profit margin**  \n\nSum of margins: \\( 3.057 + 2.269 + 3.117 = 8.443\\% \\)  \n\nAverage: \\( \\frac{8.443}{3} \\approx 2.814\\% \\)  \n\n---\n\n**5. Round to one decimal place**  \n\n\\( 2.8\\% \\)  \n\n---\n\n**Final answer:**  \n\\[\n\\boxed{2.8}\n\\]",
+      "input_tokens": 663,
+      "output_tokens": 350,
+      "cost": 0.00019082000000000002,
+      "score": 1
+    },
+    {
+      "id": "financebench_id_04417",
+      "question": "What is the year end FY2019 total amount of inventories for Best Buy? Answer in USD millions. Base your judgments on the information provided primarily in the balance sheet.",
+      "gold_answer": "$5409.00",
+      "prediction": "Based on the balance sheet provided, the year end FY2019 total amount of inventories for Best Buy is **$5,409 million**.\n\nThis is taken from the \"Merchandise inventories\" line under Current Assets for the period ending February 2, 2019.",
+      "input_tokens": 583,
+      "output_tokens": 56,
+      "cost": 9.730000000000001e-05,
+      "score": 1
+    }
+  ]
+}
